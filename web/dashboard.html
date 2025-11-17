@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Healthcare Dashboard — Tasks 1-4</title>
+
+  <!-- Plotly CDN -->
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+
+  <style>
+    :root {
+      --bg: #071129;
+      --card: #0f172a;
+      --muted: #9fb0d6;
+      --accent: #4fd1c5;
+      --glass: rgba(255,255,255,0.02);
+      color-scheme: dark;
+    }
+    html,body { height:100%; margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: linear-gradient(135deg,var(--bg) 0%, #041029 100%); color:#e6eef8; }
+    .topbar { display:flex; align-items:center; gap:12px; padding:12px 18px; background: linear-gradient(180deg,var(--glass), rgba(255,255,255,0.01)); box-shadow: 0 8px 30px rgba(0,0,0,0.5); position:sticky; top:0; z-index:20; }
+    .brand { font-weight:700; font-size:18px; }
+    .controls { margin-left:auto; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    .controls label { font-size:13px; color:var(--muted); }
+    .controls input[type=date], .controls select { background:transparent; color:inherit; padding:6px 8px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); }
+    .wrap { display:flex; height: calc(100% - 64px); }
+    .sidebar { width:260px; padding:18px; box-shadow:2px 0 20px rgba(0,0,0,0.6); background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00)); overflow:auto; }
+    .sidebar .title { font-weight:700; margin-bottom:8px; }
+    .nav button { display:block; width:100%; text-align:left; padding:10px 12px; border-radius:8px; border:none; background:transparent; color:var(--muted); margin-bottom:8px; cursor:pointer; }
+    .nav button.active { background: linear-gradient(90deg, rgba(79,209,197,0.12), rgba(79,209,197,0.04)); color:#dff6f3; }
+    .content { flex:1; padding:18px; overflow:auto; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:10px; padding:14px; margin-bottom:14px; box-shadow: 0 10px 30px rgba(2,6,20,0.6); }
+    .section { display:none; }
+    .section.active { display:block; }
+    h2 { margin:0 0 8px 0; font-size:18px; }
+    label.inline { display:block; margin-top:8px; color:var(--muted); font-size:13px; }
+    input[type=text], textarea, select { width:100%; padding:8px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit; margin-top:6px; }
+    button.btn { background:var(--accent); color:#021; border:none; padding:8px 12px; border-radius:8px; font-weight:700; cursor:pointer; }
+    .result { margin-top:12px; padding:12px; border-left:4px solid var(--accent); background: rgba(79,209,197,0.03); color:#dff6f3; border-radius:8px; white-space:pre-wrap; }
+    .note { color:var(--muted); font-size:13px; margin-top:6px; }
+    @media (max-width:900px) {
+      .wrap { flex-direction:column; }
+      .sidebar { width:100%; display:flex; overflow:auto; }
+      .content { padding:12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">Healthcare Dashboard — Tasks 1–4</div>
+    <div class="note">Interactive Plotly charts & Task 4 form</div>
+    <div class="controls" id="top-controls">
+      <label>From <input type="date" id="date_from" /></label>
+      <label>To <input type="date" id="date_to" /></label>
+      <label>Hospital
+        <select id="filter_hospital"><option value="__ALL__">All</option></select>
+      </label>
+      <label>Insurer
+        <select id="filter_insurer"><option value="__ALL__">All</option></select>
+      </label>
+      <button class="btn" id="apply_filters">Apply</button>
+      <button class="btn" id="reset_filters">Reset</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <aside class="sidebar">
+      <div class="title">Tasks</div>
+      <div class="nav">
+        <button class="nav-btn active" data-target="task1">Task 1 — EDA</button>
+        <button class="nav-btn" data-target="task2">Task 2 — Modeling</button>
+        <button class="nav-btn" data-target="task3">Task 3 — Anomalies</button>
+        <button class="nav-btn" data-target="task4">Task 4 — AI Recommendation</button>
+      </div>
+
+      <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03); margin:12px 0" />
+
+      <div class="note">Tips:
+        <ul style="padding-left:16px;color:var(--muted);font-size:13px">
+          <li>Large datasets: for best performance pre-generate reduced JSON files in <code>data/</code>.</li>
+          <li>Task 4 tries local server at <code>127.0.0.1:7860/generate</code>. Run the Flask API for LLM outputs.</li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="content">
+      <!-- Task 1 -->
+      <section id="task1" class="section active">
+        <div class="card"><h2>Age distribution</h2><div id="plot_age" style="height:360px;"></div></div>
+        <div class="card"><h2>Billing — Violin + Box</h2><div id="plot_billing" style="height:360px;"></div></div>
+        <div class="card"><h2>Room Number — Top occurrences</h2><div id="plot_rooms" style="height:320px;"></div></div>
+        <div class="card"><h2>Medical Condition — top</h2><div id="plot_conditions" style="height:320px;"></div></div>
+        <div class="card"><h2>Admission Type — frequency</h2><div id="plot_admission" style="height:260px;"></div></div>
+        <div class="card"><h2>Medication — top</h2><div id="plot_medication" style="height:320px;"></div></div>
+      </section>
+
+      <!-- Task 2 -->
+      <section id="task2" class="section">
+        <div class="card">
+          <h2>Modeling — Predicted vs Actual (sample)</h2>
+          <div id="plot_model" style="height:420px;"></div>
+          <div id="model_metrics" class="note" style="margin-top:8px"></div>
+        </div>
+      </section>
+
+      <!-- Task 3 -->
+      <section id="task3" class="section">
+        <div class="card"><h2>Anomaly Detection — Billing Amounts</h2>
+          <div id="anom_summary" class="note"></div>
+        </div>
+        <div class="card"><div id="plot_anom_scatter" style="height:360px;"></div></div>
+        <div class="card"><div id="plot_anom_hist" style="height:320px;"></div></div>
+      </section>
+
+      <!-- Task 4 -->
+      <section id="task4" class="section">
+        <div class="card">
+          <h2>AI Doctor Recommendation — Interactive</h2>
+          <p class="note">Enter Age, Medical Condition, Medication and choose predicted test result. The form will try a local Flask server at <code>127.0.0.1:7860/generate</code> and if unreachable will use a safe client-side fallback.</p>
+
+          <div style="display:flex;gap:12px;">
+            <div style="flex:1">
+              <label class="inline">Age <input id="age" type="text" placeholder="e.g. 45" /></label>
+            </div>
+            <div style="width:220px">
+              <label class="inline">Predicted result
+                <select id="predicted_result">
+                  <option>Abnormal</option>
+                  <option>Normal</option>
+                  <option>Inconclusive</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <label class="inline">Medical Condition <input id="medical_condition" type="text" placeholder="e.g. Hypertension" /></label>
+          <label class="inline">Medication <input id="medication" type="text" placeholder="e.g. Lisinopril" /></label>
+
+          <div style="margin-top:10px; display:flex; gap:8px;">
+            <button class="btn" id="generate">Generate</button>
+            <button class="btn" id="clear">Clear</button>
+            <div id="task4_status" class="note" style="margin-left:8px"></div>
+          </div>
+
+          <div id="task4_output" class="result" style="display:none;"></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+<script>
+/*
+  dashboard.html
+  - The page will try to fetch optional JSON files from ../data/
+    - data/client_data.json         -> array of rows (Age, Medical Condition, Medication, Test Results, Billing Amount, Date of Admission, Hospital, Insurance Provider, Room Number)
+    - data/model_sample.json        -> array of sample {Test Results, Age, Medical Condition, Medication, Billing Amount}
+    - data/billing_rows.json        -> array of {Billing Amount, Date of Admission, Hospital, Insurance Provider}
+    - data/meta_filters.json        -> {"hospitals": [...], "insurers":[...], "date_min":"YYYY-MM-DD", "date_max":"YYYY-MM-DD"}
+
+  If those files are missing the page uses small fallback samples (safe).
+  This approach avoids embedding extremely large JSON into the HTML, which can freeze browsers.
+*/
+
+const PATH_PREFIX = "../data/"; // change if your data folder location differs
+
+// fallback small sample data (used if fetch fails)
+const FALLBACK_CLIENT_DATA = [
+  {"Age":"45","Medical Condition":"Hypertension","Medication":"Lisinopril","Test Results":"Abnormal","Billing Amount":1200,"Date of Admission":"2025-01-15","Hospital":"City Hospital","Insurance Provider":"Providence","Room Number":"101"},
+  {"Age":"30","Medical Condition":"Asthma","Medication":"Salbutamol","Test Results":"Normal","Billing Amount":300,"Date of Admission":"2025-03-12","Hospital":"General Care","Insurance Provider":"HealthPlus","Room Number":"205"},
+  {"Age":"67","Medical Condition":"Diabetes","Medication":"Metformin","Test Results":"Abnormal","Billing Amount":4500,"Date of Admission":"2024-12-03","Hospital":"City Hospital","Insurance Provider":"Providence","Room Number":"103"}
+];
+
+const FALLBACK_MODEL_SAMPLE = [
+  {"Test Results":"Abnormal","Age":"45","Medical Condition":"Hypertension","Medication":"Lisinopril","Billing Amount":1200},
+  {"Test Results":"Normal","Age":"30","Medical Condition":"Asthma","Medication":"Salbutamol","Billing Amount":300},
+  {"Test Results":"Abnormal","Age":"67","Medical Condition":"Diabetes","Medication":"Metformin","Billing Amount":4500}
+];
+
+const FALLBACK_BILLING_ROWS = [
+  {"Billing Amount":1200,"Date of Admission":"2025-01-15","Hospital":"City Hospital","Insurance Provider":"Providence"},
+  {"Billing Amount":300,"Date of Admission":"2025-03-12","Hospital":"General Care","Insurance Provider":"HealthPlus"},
+  {"Billing Amount":4500,"Date of Admission":"2024-12-03","Hospital":"City Hospital","Insurance Provider":"Providence"}
+];
+
+const FALLBACK_META = {
+  "hospitals": ["City Hospital","General Care"],
+  "insurers": ["Providence","HealthPlus"],
+  "date_min": "2024-01-01",
+  "date_max": "2025-12-31"
+};
+
+// utility: try fetch JSON and fallback on error
+async function fetchJsonOr(path, fallback) {
+  try {
+    const resp = await fetch(path, {cache:'no-store'});
+    if (!resp.ok) throw new Error('fetch failed ' + resp.status);
+    const j = await resp.json();
+    return j;
+  } catch (e) {
+    return fallback;
+  }
+}
+
+// global data holders
+let CLIENT_DATA = [];
+let MODEL_SAMPLE = [];
+let BILLING_ROWS = [];
+let META = null;
+
+// load optional data files (non-blocking UI)
+async function loadDataFiles(){
+  CLIENT_DATA = await fetchJsonOr(PATH_PREFIX + "client_data.json", FALLBACK_CLIENT_DATA);
+  MODEL_SAMPLE = await fetchJsonOr(PATH_PREFIX + "model_sample.json", FALLBACK_MODEL_SAMPLE);
+  BILLING_ROWS = await fetchJsonOr(PATH_PREFIX + "billing_rows.json", FALLBACK_BILLING_ROWS);
+  META = await fetchJsonOr(PATH_PREFIX + "meta_filters.json", FALLBACK_META);
+
+  populateFilterControls();
+  // If PAGE loaded and active, render charts:
+  renderAll();
+}
+
+// populate hospital/insurer selects and date inputs using META or derived values
+function populateFilterControls(){
+  const hospSel = document.getElementById('filter_hospital');
+  const insSel = document.getElementById('filter_insurer');
+
+  // clear extras
+  while (hospSel.options.length>1) hospSel.remove(1);
+  while (insSel.options.length>1) insSel.remove(1);
+
+  const hospitals = (META && META.hospitals) ? META.hospitals : Array.from(new Set(CLIENT_DATA.map(r=>r['Hospital']).filter(Boolean)));
+  const insurers = (META && META.insurers) ? META.insurers : Array.from(new Set(CLIENT_DATA.map(r=>r['Insurance Provider']).filter(Boolean)));
+
+  hospitals.forEach(h => {
+    const opt = document.createElement('option'); opt.value = h; opt.text = h; hospSel.appendChild(opt);
+  });
+  insurers.forEach(i => {
+    const opt = document.createElement('option'); opt.value = i; opt.text = i; insSel.appendChild(opt);
+  });
+
+  if (META && META.date_min) document.getElementById('date_from').value = META.date_min;
+  if (META && META.date_max) document.getElementById('date_to').value = META.date_max;
+}
+
+// Apply filters: date range, hospital, insurer
+function applyFiltersToData(){
+  const fromVal = document.getElementById('date_from').value;
+  const toVal = document.getElementById('date_to').value;
+  const hosp = document.getElementById('filter_hospital').value;
+  const ins = document.getElementById('filter_insurer').value;
+  const fromDate = fromVal ? new Date(fromVal) : null;
+  const toDate = toVal ? new Date(toVal) : null;
+
+  return CLIENT_DATA.filter(r => {
+    try {
+      if (fromDate || toDate) {
+        const d = r['Date of Admission'] ? new Date(r['Date of Admission']) : null;
+        if (d) {
+          if (fromDate && d < fromDate) return false;
+          if (toDate && d > toDate) return false;
+        }
+      }
+      if (hosp !== '__ALL__' && r['Hospital'] && r['Hospital'] !== hosp) return false;
+      if (ins !== '__ALL__' && r['Insurance Provider'] && r['Insurance Provider'] !== ins) return false;
+      return true;
+    } catch(e) { return true; }
+  });
+}
+
+// ---------- Plot renderers (Plotly) ----------
+function renderAgePlot(data){
+  const ages = data.map(d => d['Age']).filter(x=>x!=null).map(Number);
+  const trace = { x: ages, type:'histogram', nbinsx:30, marker:{line:{width:0}} };
+  const layout = { title:'Age distribution', margin:{t:40,l:40,r:20,b:40} };
+  Plotly.react('plot_age', [trace], layout, {responsive:true});
+}
+
+function renderBillingPlot(data){
+  const vals = data.map(d => d['Billing Amount']).filter(x=>x!=null).map(Number);
+  // use violin; convert to trace format
+  const trace = { y: vals, type: 'violin', points:false, box:{visible:true}, meanline:{visible:true} };
+  const layout = { title:'Billing Amount — Violin + Box', margin:{t:40,l:40,r:20,b:40} };
+  Plotly.react('plot_billing', [trace], layout, {responsive:true});
+}
+
+function renderRoomsPlot(data){
+  const counts = {};
+  data.forEach(r => { const k = r['Room Number'] || 'Unknown'; counts[k] = (counts[k]||0)+1; });
+  const items = Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,50);
+  const x = items.map(i=>i[0]), y = items.map(i=>i[1]);
+  Plotly.react('plot_rooms', [{x:x,y:y,type:'bar'}], {title:'Room Number — Top occurrences', margin:{t:40,l:80,r:20,b:160}, xaxis:{tickangle:-45}}, {responsive:true});
+}
+
+function renderConditionsPlot(data){
+  const counts = {};
+  data.forEach(r => { const k = r['Medical Condition'] || 'Unknown'; counts[k] = (counts[k]||0)+1; });
+  const items = Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,40);
+  Plotly.react('plot_conditions', [{x:items.map(i=>i[0]), y:items.map(i=>i[1]), type:'bar'}], {title:'Medical Condition — top', margin:{t:40,l:60,r:20,b:140}}, {responsive:true});
+}
+
+function renderAdmissionPlot(data){
+  const counts = {};
+  data.forEach(r => { const k = r['Admission Type'] || 'Unknown'; counts[k] = (counts[k]||0)+1; });
+  const items = Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+  Plotly.react('plot_admission', [{x:items.map(i=>i[0]), y:items.map(i=>i[1]), type:'bar'}], {title:'Admission Type — frequency', margin:{t:40,l:60,r:20,b:100}}, {responsive:true});
+}
+
+function renderMedicationPlot(data){
+  const counts = {};
+  data.forEach(r => { const k = r['Medication'] || 'Unknown'; counts[k] = (counts[k]||0)+1; });
+  const items = Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,40);
+  Plotly.react('plot_medication', [{x:items.map(i=>i[0]), y:items.map(i=>i[1]), type:'bar'}], {title:'Medication — top', margin:{t:40,l:60,r:20,b:140}}, {responsive:true});
+}
+
+// Task 2: modelling sample visualization (client-side)
+function renderModelPlot(){
+  // If MODEL_SAMPLE has many rows we just show labels vs index
+  const actual = MODEL_SAMPLE.map(r => r['Test Results'] || String(r['TestResults']||'Unknown'));
+  const idx = actual.map((v,i)=>i);
+  const trace = { x: idx, y: actual, mode:'markers', type:'scatter', marker:{size:8} };
+  Plotly.react('plot_model', [trace], {title:'Sample Test Results (raw values) — index vs label', margin:{t:40,l:60,r:20,b:40}}, {responsive:true});
+  document.getElementById('model_metrics').innerText = "This view is a client-side sample. To show model metrics (accuracy/confusion), run your server-side modeling script and provide predictions.";
+}
+
+// Task 3: anomaly detection (z-score + simple isolation-like top 1%)
+function computeAnomalies(billingRows){
+  const vals = billingRows.map((r,i)=>({i:i, val: r['Billing Amount']!=null?Number(r['Billing Amount']):null, raw:r})).filter(x=>x.val!=null);
+  const numbers = vals.map(v=>v.val);
+  if(numbers.length===0) return {anomalyIdx: [], vals: vals};
+  const mean = numbers.reduce((a,b)=>a+b,0)/numbers.length;
+  const sd = Math.sqrt(numbers.map(x=>Math.pow(x-mean,2)).reduce((a,b)=>a+b,0)/numbers.length);
+  const zThresh = 3.0;
+  const an_z = vals.filter(v=>Math.abs((v.val-mean)/sd) > zThresh).map(v=>v.i);
+  const sorted = [...vals].sort((a,b)=>a.val-b.val);
+  const k = Math.max(1, Math.floor(sorted.length*0.01));
+  const an_iso = new Set();
+  for(let j=0;j<k;j++){ an_iso.add(sorted[j].i); an_iso.add(sorted[sorted.length-1-j].i); }
+  const union = Array.from(new Set([...an_z, ...Array.from(an_iso)]));
+  return {anomalyIdx: union, vals: vals};
+}
+
+function renderAnomalyPlots(filteredBilling){
+  const res = computeAnomalies(filteredBilling);
+  const xs = filteredBilling.map((r,i)=>i);
+  const ys = filteredBilling.map(r => r['Billing Amount']!=null?Number(r['Billing Amount']):null);
+  const colors = xs.map(i => res.anomalyIdx.includes(i) ? 'red' : 'blue');
+  Plotly.react('plot_anom_scatter', [{x:xs, y:ys, mode:'markers', marker:{color:colors, size:8}}], {title:'Billing Amounts — anomalies highlighted', margin:{t:40,l:60,r:20,b:40}}, {responsive:true});
+  Plotly.react('plot_anom_hist', [{x: ys.filter(x=>x!=null), type:'histogram', nbinsx:50}], {title:'Billing distribution', margin:{t:40,l:60,r:20,b:40}}, {responsive:true});
+
+  // summary
+  const n = res.anomalyIdx.length;
+  document.getElementById('anom_summary').innerHTML = `<strong>Detected anomalies:</strong> ${n} (methods: z-score + top-1% rule). Top anomalies flagged for review.`;
+}
+
+// Render everything (called on load & when filters change)
+function renderAll(){
+  const filtered = applyFiltersToData();
+  renderAgePlot(filtered);
+  renderBillingPlot(filtered);
+  renderRoomsPlot(filtered);
+  renderConditionsPlot(filtered);
+  renderAdmissionPlot(filtered);
+  renderMedicationPlot(filtered);
+  renderModelPlot();
+
+  // filter billing rows similarly
+  const hospSel = document.getElementById('filter_hospital').value;
+  const insSel = document.getElementById('filter_insurer').value;
+  const fromVal = document.getElementById('date_from').value;
+  const toVal = document.getElementById('date_to').value;
+  const fb = BILLING_ROWS.filter(r => {
+    try {
+      if (hospSel !== '__ALL__' && r['Hospital'] && r['Hospital'] !== hospSel) return false;
+      if (insSel !== '__ALL__' && r['Insurance Provider'] && r['Insurance Provider'] !== insSel) return false;
+      if (fromVal && r['Date of Admission']) { if (new Date(r['Date of Admission']) < new Date(fromVal)) return false; }
+      if (toVal && r['Date of Admission']) { if (new Date(r['Date of Admission']) > new Date(toVal)) return false; }
+      return true;
+    } catch(e) { return true; }
+  });
+
+  renderAnomalyPlots(fb);
+}
+
+// Sidebar nav logic
+document.querySelectorAll('.nav-btn').forEach(btn=>{
+  btn.addEventListener('click', (ev)=>{
+    document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const target = btn.dataset.target;
+    document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+    document.getElementById(target).classList.add('active');
+    // render current view (in case data changed)
+    renderAll();
+  });
+});
+
+// filters
+document.getElementById('apply_filters').addEventListener('click', ()=>renderAll());
+document.getElementById('reset_filters').addEventListener('click', ()=>{
+  document.getElementById('filter_hospital').value='__ALL__';
+  document.getElementById('filter_insurer').value='__ALL__';
+  if (META && META.date_min) document.getElementById('date_from').value = META.date_min; else document.getElementById('date_from').value='';
+  if (META && META.date_max) document.getElementById('date_to').value = META.date_max; else document.getElementById('date_to').value='';
+  renderAll();
+});
+
+// ---------------- Task 4: AI Recommendation form logic ----------------
+const SERVER_URL = "http://127.0.0.1:7860/generate"; // local flask
+async function callServer(payload){
+  try {
+    const resp = await fetch(SERVER_URL, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload)});
+    if (!resp.ok) throw new Error('Server returned ' + resp.status);
+    return await resp.json();
+  } catch(e) {
+    throw e;
+  }
+}
+
+function clientFallback(predicted_result, age, medical_condition, medication){
+  const lines = [];
+  lines.push(`As a clinician I note the predicted test result: ${predicted_result}.`);
+  if (age) lines.push(`Given the patient's age (${age}) and condition (${medical_condition}), consider confirming with a targeted follow-up test.`);
+  else lines.push(`Given the condition (${medical_condition}), consider confirming with a targeted follow-up test.`);
+  if (medication && medication.toLowerCase() !== 'unknown' && medication.trim() !== '') lines.push(`Review current medication (${medication}) for interactions or dose adjustments.`);
+  lines.push("Maintain hydration and rest; avoid strenuous activity until reviewed. If symptoms worsen (fever, severe pain, difficulty breathing), seek immediate care.");
+  lines.push("Follow up with your primary physician within 3–7 days.");
+  return lines.join(' ');
+}
+
+document.getElementById('generate').addEventListener('click', async ()=>{
+  const age = document.getElementById('age').value || '';
+  const predicted_result = document.getElementById('predicted_result').value || 'Abnormal';
+  const medical_condition = document.getElementById('medical_condition').value || '';
+  const medication = document.getElementById('medication').value || '';
+  const status = document.getElementById('task4_status');
+  const output = document.getElementById('task4_output');
+  status.innerText = "Attempting local server...";
+  output.style.display = 'none';
+  const payload = { age, medical_condition, medication, predicted_result };
+
+  try {
+    const data = await callServer(payload);
+    if (data && data.recommendation) {
+      output.innerText = data.recommendation;
+      output.style.display = 'block';
+      status.innerText = `Generated (source: ${data.source || 'server'})`;
+      return;
+    } else {
+      throw new Error('No recommendation in response');
+    }
+  } catch(err) {
+    console.warn('Server call failed:', err);
+    status.innerText = 'Server unreachable or error — using fallback generator';
+    const rec = clientFallback(predicted_result, age, medical_condition, medication);
+    output.innerText = rec;
+    output.style.display = 'block';
+  }
+});
+
+document.getElementById('clear').addEventListener('click', ()=>{
+  document.getElementById('age').value = '';
+  document.getElementById('predicted_result').value = 'Abnormal';
+  document.getElementById('medical_condition').value = '';
+  document.getElementById('medication').value = '';
+  document.getElementById('task4_output').style.display = 'none';
+  document.getElementById('task4_status').innerText = '';
+});
+
+// load optional data and initialize
+loadDataFiles();
+
+</script>
+</body>
+</html>

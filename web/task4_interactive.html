@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task 4 — AI Doctor Recommendation</title>
+  <style>
+    :root{--bg:#071129;--muted:#9fb0d6;--accent:#4fd1c5}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Helvetica,Arial;background:linear-gradient(180deg,#041029 0%, #071129 100%);color:#e6eef8;padding:28px}
+    .card{max-width:920px;margin:0 auto;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:20px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+    h1{margin:0 0 6px 0}
+    .note{color:var(--muted);font-size:13px;margin-bottom:12px}
+    label{display:block;color:var(--muted);margin-top:10px;font-size:13px}
+    input[type=text], select, textarea{width:100%;padding:10px;margin-top:6px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit}
+    .row{display:flex;gap:12px}
+    .col{flex:1}
+    .controls{display:flex;gap:10px;margin-top:12px;align-items:center}
+    button.btn{background:var(--accent);color:#021;border:none;padding:10px 14px;border-radius:8px;font-weight:700;cursor:pointer}
+    .result{margin-top:14px;padding:12px;border-left:4px solid var(--accent);background:rgba(79,209,197,0.03);color:#dff6f3;border-radius:8px;white-space:pre-wrap}
+    .status{margin-left:8px;color:var(--muted);font-size:13px}
+    .footer{margin-top:12px;color:var(--muted);font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="card" role="main">
+    <h1>AI Doctor Recommendation — Interactive</h1>
+    <div class="note">Enter patient attributes and click <strong>Generate</strong>. The page will try your local Flask server at <code>http://127.0.0.1:7860/generate</code>. If not available, a safe client-side fallback recommendation will be shown.</div>
+
+    <div class="row">
+      <div class="col">
+        <label>Age</label>
+        <input id="age" type="text" placeholder="e.g. 62" />
+      </div>
+      <div style="width:220px">
+        <label>Predicted Test Result</label>
+        <select id="predicted_result">
+          <option>Abnormal</option>
+          <option>Normal</option>
+          <option>Inconclusive</option>
+        </select>
+      </div>
+    </div>
+
+    <label>Medical Condition</label>
+    <input id="medical_condition" type="text" placeholder="e.g. Type 2 Diabetes" />
+
+    <label>Medication</label>
+    <input id="medication" type="text" placeholder="e.g. Metformin" />
+
+    <div class="controls">
+      <button class="btn" id="generate">Generate</button>
+      <button class="btn" id="clear" style="background:#2b3b4a;color:#e6eef8">Clear</button>
+      <div id="status" class="status" aria-live="polite"></div>
+    </div>
+
+    <div id="output" class="result" style="display:none"></div>
+
+    <div class="footer">
+      <strong>Disclaimer:</strong> This tool provides general advice only. It is not a medical diagnosis. Follow-up with a healthcare professional is required for clinical decisions.
+    </div>
+  </div>
+
+<script>
+/* Task 4 interactive JS
+   - Tries local Flask endpoint POST /generate (127.0.0.1:7860)
+   - If unreachable or error, uses client-side fallback template
+*/
+const SERVER_URL = "http://127.0.0.1:7860/generate";
+
+function clientFallback(predicted_result, age, medical_condition, medication) {
+  const lines = [];
+  lines.push(`As a clinician I note the predicted test result: ${predicted_result}.`);
+  if (age) lines.push(`Given the patient's age (${age}) and condition (${medical_condition}), I recommend confirming with a targeted follow-up test (e.g., repeat or additional labs/imaging as appropriate).`);
+  else lines.push(`Given the medical condition (${medical_condition}), I recommend confirming with a targeted follow-up test.`);
+  if (medication && medication.trim() && !['none','unknown','n/a'].includes(medication.toLowerCase())) {
+    lines.push(`Please review current medication (${medication}) for potential interactions or dose adjustments.`);
+  }
+  lines.push("Maintain hydration and rest; avoid strenuous activity until reviewed. If symptoms worsen (fever, severe pain, breathlessness), seek immediate care.");
+  lines.push("Follow up with your primary care provider within 3–7 days for review.");
+  return lines.join(" ");
+}
+
+async function callServer(payload) {
+  const resp = await fetch(SERVER_URL, {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify(payload),
+    mode: "cors"
+  });
+  if (!resp.ok) throw new Error('Server returned ' + resp.status);
+  return resp.json();
+}
+
+document.getElementById('generate').addEventListener('click', async () => {
+  const age = document.getElementById('age').value.trim();
+  const medical_condition = document.getElementById('medical_condition').value.trim() || "Unknown";
+  const medication = document.getElementById('medication').value.trim() || "Unknown";
+  const predicted_result = document.getElementById('predicted_result').value;
+
+  const statusEl = document.getElementById('status');
+  const outputEl = document.getElementById('output');
+  outputEl.style.display = 'none';
+  statusEl.textContent = 'Trying local server...';
+
+  const payload = { age, medical_condition, medication, predicted_result };
+
+  try {
+    const data = await callServer(payload);
+    if (data && data.recommendation) {
+      outputEl.textContent = data.recommendation;
+      outputEl.style.display = 'block';
+      statusEl.textContent = `Generated (source: ${data.source || 'server'})`;
+      return;
+    } else {
+      throw new Error('No recommendation returned');
+    }
+  } catch (err) {
+    // server unreachable or error -> fallback
+    console.warn('Server call failed:', err);
+    statusEl.textContent = 'Server not reachable — using local fallback';
+    const rec = clientFallback(predicted_result, age, medical_condition, medication);
+    outputEl.textContent = rec;
+    outputEl.style.display = 'block';
+  }
+});
+
+document.getElementById('clear').addEventListener('click', () => {
+  document.getElementById('age').value = '';
+  document.getElementById('medical_condition').value = '';
+  document.getElementById('medication').value = '';
+  document.getElementById('predicted_result').value = 'Abnormal';
+  document.getElementById('status').textContent = '';
+  document.getElementById('output').style.display = 'none';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,546 @@
+,Billing Amount,Name,Medical Condition,Date of Admission,Hospital,Insurance Provider,Medication
+20,42.5145885533243,tIMOTHY burNs,Asthma,2023-06-28,Jones LLC,Blue Cross,Aspirin
+132,-502.5078127009479,ashLEy ERIcKSoN,Cancer,2019-11-05,"and Johnson Moore, Branch",Aetna,Penicillin
+312,386.0540546913368,ANgeL RaNDOlPH ddS,Asthma,2023-07-06,"White Wilson and Farmer,",UnitedHealthcare,Aspirin
+323,51587.93681650202,ashLEy vasQUEZ,Asthma,2021-11-24,"Baker, Weber Patton and",Medicare,Ibuprofen
+456,50332.93241120667,KRyStal mENDoZA,Cancer,2020-09-18,Foster-Thomas,Medicare,Aspirin
+507,50563.79858462743,sHaNe TaTe,Cancer,2024-03-19,Inc Rangel,Cigna,Penicillin
+799,-1018.245371228288,CHRisTOPHer wEiss,Asthma,2023-02-16,Hunter-Hughes,Aetna,Penicillin
+905,51441.72905345395,emmA beNNeTt,Obesity,2021-02-13,Archer Inc,UnitedHealthcare,Aspirin
+1018,-306.3649251412676,AsHley WaRnER,Hypertension,2021-12-21,"and Wagner, Lee Klein",Aetna,Ibuprofen
+1203,50378.30056216691,JaSon sMitH,Arthritis,2021-12-05,Conley-Wood,UnitedHealthcare,Ibuprofen
+1323,50838.48295563596,sArA Green,Asthma,2023-06-02,LLC Dickerson,Medicare,Lipitor
+1421,-109.09712199628302,JAY galloWaY,Asthma,2021-01-20,Group Peters,Blue Cross,Ibuprofen
+1574,52181.837792399056,BRETT mARshAll,Asthma,2021-11-10,PLC Garner,Aetna,Penicillin
+1748,51146.16783807289,jaiMe THoMPSON,Arthritis,2020-09-03,Washington and Sons,Cigna,Penicillin
+1763,50713.56222403902,jENNiFEr wEST,Asthma,2022-08-09,Wright-Walker,Aetna,Ibuprofen
+1834,49.45011677425987,kRISTiE VASqueZ,Arthritis,2022-07-28,"Rowe, Stone and Patterson",Aetna,Lipitor
+1848,50404.28210395663,tAyLor JOnES,Arthritis,2021-12-12,Medina-Palmer,Cigna,Aspirin
+1886,51059.72780393654,JEFFReY livIngSTON DDS,Arthritis,2019-11-21,Inc Edwards,Cigna,Penicillin
+1920,50437.74621614325,KarI iBARRA,Cancer,2023-10-26,Inc Cannon,Cigna,Ibuprofen
+1937,50658.52882138885,Chloe CRUz,Obesity,2021-02-25,Best-Ramsey,Cigna,Lipitor
+2057,367.9888035209871,kiMBERLY nElSOn,Arthritis,2021-11-27,Shaw-Mullins,Blue Cross,Lipitor
+2103,-576.7279068246007,josHUa wilLIamSon,Diabetes,2021-03-21,"and Huff Reeves, Dennis",Blue Cross,Aspirin
+2133,50506.097770984125,ThOmAS Sharp,Arthritis,2022-06-15,LLC Mason,Blue Cross,Penicillin
+2137,50463.976446987406,dana haRdY,Hypertension,2019-07-10,Gonzalez Sons and,Aetna,Penicillin
+2404,51199.73920806826,cYNTHIa berrY,Diabetes,2022-12-10,Hancock Group,Blue Cross,Ibuprofen
+2453,50489.19554265317,rOBErt MorrIs,Cancer,2021-10-29,Tucker-Lewis,Blue Cross,Ibuprofen
+2622,263.2973373347952,JoEl MOrGAN,Arthritis,2022-03-19,Kim-Smith,Medicare,Penicillin
+2675,50496.83340007267,christOPHer kElLer,Obesity,2019-07-10,"and Kim, Kennedy Brennan",Cigna,Aspirin
+2696,-135.9860004856837,Scott VaZqUEz,Diabetes,2023-04-12,James Ltd,Medicare,Ibuprofen
+2855,-370.9836738546819,CaROl aNDErSoN,Hypertension,2020-04-03,"Carter Carter, and Patterson",Blue Cross,Ibuprofen
+2975,171.90460383023094,cAsSAndRa goNzalES,Diabetes,2023-03-03,"and Abbott Campbell Palmer,",Blue Cross,Penicillin
+3106,50325.55700835723,emILY WILLIAMS,Diabetes,2019-12-11,Howard-Davis,Aetna,Aspirin
+3153,169.01967684915144,ChRisty SChMIdt,Obesity,2023-11-18,Ltd Wells,Medicare,Ibuprofen
+3188,51354.58100826211,SEaN BRown,Arthritis,2021-06-16,Lopez-Cook,Cigna,Aspirin
+3270,51396.75863325918,mariA halEY,Arthritis,2021-09-12,Christian Inc,Aetna,Aspirin
+3374,50506.63047889892,GaRy aDKINS,Cancer,2021-08-31,Kelly-Owens,Blue Cross,Aspirin
+3496,50420.518329819526,SarA wILliAMS,Asthma,2022-06-13,Valenzuela Group,Blue Cross,Penicillin
+3664,51006.506783535566,paTrIcIA FosTER,Diabetes,2021-09-16,LLC Thornton,UnitedHealthcare,Lipitor
+3682,51082.323867716,RACHeL MartIn,Cancer,2020-03-21,Reed LLC,Aetna,Penicillin
+3713,50833.691327318935,dAViD MOOre,Hypertension,2021-10-05,"Conner Owen, Newton and",Medicare,Penicillin
+3772,-1310.2728947084124,mr. ChRIStOPhER aLvARaDO,Obesity,2022-06-03,Johnson Inc,Blue Cross,Paracetamol
+3871,536.7560127660139,cHRIstinE GREgOrY,Asthma,2022-05-03,Bruce-Lewis,Medicare,Paracetamol
+4218,50554.30543531894,pErrY waLLace,Asthma,2020-07-09,LLC Johnson,Cigna,Paracetamol
+4385,285.97372113685174,MEgHaN bell,Asthma,2022-11-20,Pham-Evans,UnitedHealthcare,Lipitor
+4395,50575.31318754647,liSA wiLsoN,Hypertension,2021-11-19,James Inc,Blue Cross,Aspirin
+4497,50651.76035428593,James HaMILtON,Cancer,2022-03-13,King Ltd,Blue Cross,Aspirin
+4666,50633.07322906576,tom SmITH,Diabetes,2021-01-05,PLC Brown,Aetna,Paracetamol
+4738,50438.0939895152,frANCiS joNEs,Obesity,2022-09-11,"Hartman, Page Terry and",Medicare,Aspirin
+4796,50443.89275228626,PATRiCIa JoRdaN,Asthma,2023-08-11,Wagner LLC,Aetna,Penicillin
+4858,51271.52009826324,matTheW aNdErsOn,Obesity,2020-02-23,Ford-Morrison,UnitedHealthcare,Aspirin
+4874,50663.1290612258,nAtaLie joNeS,Obesity,2021-04-19,"Crawford, Robertson and Vance",Cigna,Aspirin
+5361,50935.83296485568,KIMBerlY RAmOS,Cancer,2023-12-11,"Boyer Perez Wilson, and",Medicare,Ibuprofen
+5445,-692.4088201275929,ALExAndrA KHaN,Arthritis,2022-07-14,"Bowen Lopez, and Terry",Aetna,Lipitor
+5520,416.4725758656122,JuLiE oDoNneLL,Cancer,2023-11-30,Daniel LLC,Aetna,Paracetamol
+5708,-353.86518565064034,JosEPh cOx,Diabetes,2019-10-13,Inc Ward,Blue Cross,Lipitor
+5717,51214.83435831672,ChaRleS monRoE,Diabetes,2021-07-16,"Black Mcdaniel and Johnson,",UnitedHealthcare,Penicillin
+5735,52271.66374715383,DAVId SanDOvaL,Hypertension,2019-11-02,Sons and Bailey,Blue Cross,Ibuprofen
+5748,51147.72629054291,BreNDa Costa,Hypertension,2024-04-01,Peterson-Powell,Aetna,Penicillin
+5764,50500.71668866924,donaLd SteIn,Diabetes,2023-12-14,Ford-Robinson,Cigna,Lipitor
+5897,50649.22885130171,diaNa RosS,Cancer,2019-06-06,"Vincent, Howell and Adams",Aetna,Lipitor
+6096,86.13370727390657,Ana stoKES,Cancer,2023-02-10,"and Johnson Walker Bruce,",Cigna,Ibuprofen
+6227,50459.91761379863,AliCia BarNES,Cancer,2024-04-14,PLC Perez,Blue Cross,Lipitor
+6336,-378.9607841101273,miTchElL MAlDOnADo,Asthma,2022-06-22,Richardson-Bennett,Medicare,Lipitor
+6481,51567.27767127847,TIfFaNy BoWman,Arthritis,2020-12-03,Bowman-Jimenez,Aetna,Aspirin
+6545,392.9135481332535,MackEnZiE MAxwEll,Arthritis,2019-08-03,"and Alvarez, Cox Powers",Cigna,Ibuprofen
+6596,-367.20395907245006,juLiE cHRisTIAn,Diabetes,2019-06-30,Group Mcconnell,Cigna,Lipitor
+6663,52170.03685355641,LAuRie hOod,Arthritis,2021-06-27,Walker-Garcia,Cigna,Penicillin
+6798,-198.28380639042732,AlExaNDER gArdneR,Cancer,2023-03-23,Maldonado Group,Cigna,Aspirin
+6922,51257.62079323422,COrey fLOYd,Arthritis,2023-07-21,Burns-Rose,Medicare,Penicillin
+6961,-43.09852158891363,anGelA aLlEn,Diabetes,2019-08-21,"Brown and Randolph, Young",Cigna,Penicillin
+7088,52211.85296638021,kathRYN GoNzales,Diabetes,2020-08-11,Miller Ltd,Aetna,Paracetamol
+7101,380.5753404458874,paul WAtSOn,Obesity,2022-03-29,and Rodriguez Sons,Medicare,Lipitor
+7104,51231.93285860687,AlLisoN CarpEnTER,Cancer,2021-10-21,"Hutchinson and Nelson, Morris",Cigna,Penicillin
+7120,50398.77815335308,shellY alleN,Asthma,2021-03-06,"Brown Mills and Brooks,",UnitedHealthcare,Lipitor
+7308,53.25697799131194,jacoB Lee,Diabetes,2020-04-12,Fernandez-Hunt,Cigna,Penicillin
+7612,50423.57560860532,caRLoS taYLoR,Obesity,2020-06-19,Sons Jones and,Aetna,Paracetamol
+7776,98.86732039284936,BrENdA THOMas,Diabetes,2023-04-14,"and Peters, Rivera Valdez",Aetna,Penicillin
+7859,50690.41639635796,mIcHaEL MALdoNADO,Obesity,2023-11-15,Cruz Group,Cigna,Aspirin
+7861,50589.58803601776,MaTtHew sExTON,Hypertension,2022-09-23,PLC Jackson,Cigna,Penicillin
+7871,468.29900556048153,mArgAReT caMACHo,Diabetes,2020-04-03,"Andrews Mcgee, and Robertson",Aetna,Penicillin
+8120,50441.62869710699,TAMmY RUssELl,Hypertension,2024-03-09,Davis-Bates,Aetna,Penicillin
+8127,375.9634243331809,ms. VaNESSa LopEz,Diabetes,2021-11-18,Lawson Ltd,Medicare,Penicillin
+8368,50372.26150470294,jefFREy HODGE,Diabetes,2023-04-09,Miller-Moreno,Medicare,Lipitor
+8372,441.336068269522,amaNdA hanSoN,Asthma,2020-07-21,Sanders-Navarro,Blue Cross,Lipitor
+8413,162.19793743577952,COURTneY sTEWArt,Hypertension,2020-08-29,"and Gonzalez Gray, Bennett",Medicare,Penicillin
+8469,50839.84233997379,BRian Jackson,Diabetes,2023-07-01,Williams-Floyd,Blue Cross,Aspirin
+8635,50507.189579877646,saRA JamES,Hypertension,2019-07-12,Wiggins-Ruiz,Medicare,Aspirin
+8757,-857.1259327108069,ALAN scOTT,Asthma,2019-10-23,Lopez-Hughes,Medicare,Paracetamol
+8912,50337.59410082096,kaReN ThOMas,Asthma,2023-02-14,LLC Garcia,Medicare,Ibuprofen
+9051,50444.65851990538,Amy CHuNG,Diabetes,2022-04-28,Group Velasquez,Cigna,Aspirin
+9067,50339.83150309839,JaCob avery,Obesity,2021-11-01,Green-Patterson,Blue Cross,Lipitor
+9137,306.83979370517966,KElly parKER,Hypertension,2019-11-21,Ford-Ryan,UnitedHealthcare,Aspirin
+9236,50361.75684821677,STepHaNiE MOlinA,Obesity,2020-03-05,Moreno-Ingram,Blue Cross,Lipitor
+9350,50324.41220602525,mOrgAn ElLIoTT,Arthritis,2021-09-29,Howell-Mcpherson,UnitedHealthcare,Lipitor
+9352,50414.20328390744,CRystAL RiVEra,Asthma,2023-08-10,Ltd Davis,Cigna,Ibuprofen
+9375,267.15199701548204,KeNT MilLer,Arthritis,2024-01-25,White-Mathis,Medicare,Paracetamol
+9480,50500.59715672721,julie SIMs,Diabetes,2020-07-29,Grant Ltd,UnitedHealthcare,Ibuprofen
+9505,215.49980951894327,NANCy OwEns,Diabetes,2023-12-27,"and Davis, Johnson Mcintosh",Cigna,Lipitor
+9533,51.3304808035291,carl ruIz,Asthma,2020-08-22,Mendez-Ferguson,Blue Cross,Aspirin
+9790,38.96964326091825,jAred rEId,Arthritis,2023-04-10,Inc Taylor,Cigna,Aspirin
+9797,172.61339207256788,JuSTIn ObrIEn,Hypertension,2023-07-25,Thomas-Smith,Blue Cross,Penicillin
+10123,539.5149984752076,AndreA MeyEr,Diabetes,2020-11-03,Sons and Marshall,UnitedHealthcare,Aspirin
+10129,46.80336480941264,kAthY sMITH,Arthritis,2019-11-14,"Wilcox, Parker and White",Cigna,Paracetamol
+10165,50543.182647898415,JenNiFer Morton,Obesity,2021-12-29,"Murray, Blair Rojas and",Blue Cross,Ibuprofen
+10203,51144.91573779364,aMbER SMith,Asthma,2022-09-24,Adams-Krause,Blue Cross,Paracetamol
+10245,-155.0820201519948,branDOn Hall,Hypertension,2020-01-29,Sons and Evans,Aetna,Aspirin
+10254,341.95840821307274,BENjAMIN brenNan,Cancer,2024-05-04,Sons and Walker,Medicare,Aspirin
+10315,50615.14065427479,kEllY walKER,Asthma,2020-03-01,"Walker and Jones, Weber",Cigna,Penicillin
+10455,50526.712854624784,kRiStiN orTIZ,Asthma,2020-04-01,"Yu and Mckenzie Lucas,",UnitedHealthcare,Paracetamol
+10513,50390.026721753,MARY pAtTeRSON,Diabetes,2023-04-28,Haas-Shaw,Aetna,Lipitor
+10516,-211.72384541426092,LUCAS SuLLIvan,Obesity,2022-04-05,Sons and Harris,UnitedHealthcare,Aspirin
+10638,51086.36291395845,rIcArDO halL,Cancer,2021-03-23,PLC Patrick,UnitedHealthcare,Penicillin
+10736,-656.1530718064635,REbecCa ClinE,Asthma,2020-05-07,"Stout Dougherty, and Washington",Cigna,Ibuprofen
+10768,-227.9950635830784,vaLERIe ALlEn,Diabetes,2021-02-05,"Hebert, Brown Kim and",Medicare,Aspirin
+10886,51986.08446150088,jasmine OSBoRNE,Diabetes,2023-08-14,Sons Little and,Medicare,Aspirin
+11122,50833.483981358106,Courtney hUbER,Obesity,2021-12-29,"White Mason and Martinez,",Blue Cross,Penicillin
+11370,144.19121057644634,GEOrGe PeRRy,Arthritis,2022-10-21,"and Houston, Miller Good",UnitedHealthcare,Lipitor
+11602,51075.52098591952,BriAn weLLs,Hypertension,2024-02-07,Romero-Santos,Aetna,Ibuprofen
+11611,324.50339571529526,NiCHOlAS BrOoKs,Diabetes,2020-08-08,and Dyer Sons,Blue Cross,Ibuprofen
+11727,50850.185798769744,Anne danieLs,Arthritis,2019-12-09,PLC Swanson,Cigna,Penicillin
+12074,-147.07219896999095,BRiAN YOuNg,Cancer,2021-04-13,Hampton LLC,Cigna,Aspirin
+12218,-124.75643301614308,JenNiFer CruZ,Hypertension,2021-06-09,Ruiz and Sons,Blue Cross,Aspirin
+12518,50613.34460981735,stePhaNie smith,Obesity,2020-02-24,Phillips-Reed,Blue Cross,Paracetamol
+12586,50815.72122555399,JacOb smitH,Cancer,2019-06-11,Coleman-Shaw,Cigna,Paracetamol
+12594,51252.92570987018,nAthAN DRaKe,Cancer,2019-10-31,Wheeler LLC,Aetna,Paracetamol
+12725,50893.13787454491,JaSOn KiNG,Cancer,2019-06-15,"Morse and Torres, Williams",Cigna,Aspirin
+12741,51147.0577432805,MARy hEndErSoN,Arthritis,2023-08-06,Landry Inc,Blue Cross,Paracetamol
+13178,96.00185132744171,KAyla RIVERA,Cancer,2021-05-06,"Nunez Carter Jefferson, and",UnitedHealthcare,Lipitor
+13231,50831.67641686653,AnGeLA jonES,Diabetes,2024-04-05,"Hopkins, Compton Lewis and",Medicare,Ibuprofen
+13261,50703.66306417834,RaCHEL SMith,Hypertension,2022-06-08,Ortiz Group,Aetna,Aspirin
+13314,311.4240890640113,JeNnifeR JOHNSon,Obesity,2021-05-21,Bruce Group,UnitedHealthcare,Ibuprofen
+13503,515.107195094517,NIcOlE GArDNer,Hypertension,2021-03-28,"English, and Cherry Meyer",Medicare,Penicillin
+13607,50410.05234242181,daNIeL bURgESS,Diabetes,2019-06-08,"Johnson and Holt Young,",Medicare,Paracetamol
+13800,291.7343556864871,MICheLE joneS,Arthritis,2021-05-01,Sandoval-Mccarthy,UnitedHealthcare,Aspirin
+13868,52092.66989584405,CAmEroN HeRnAndez,Cancer,2023-10-15,Rocha-Carter,Medicare,Aspirin
+13937,90.82994264194237,MrS. karEN CARney,Asthma,2022-07-26,"Collins Berry, and Reed",Medicare,Paracetamol
+13959,487.2634829530923,JANE SImmoNs,Asthma,2023-03-07,"Ross Ho, Patterson and",Cigna,Aspirin
+14017,50314.93735645986,jOSEpH Anderson,Obesity,2020-03-03,"Martinez, Mcfarland Lee and",Aetna,Lipitor
+14029,32.626842628800205,LACEy roSs,Arthritis,2022-04-09,Allen-Allen,Aetna,Lipitor
+14085,50606.61662393099,GARY FItzgEralD,Arthritis,2023-02-12,Franco LLC,Aetna,Ibuprofen
+14092,-75.8194506949635,eLainE tRaN,Arthritis,2022-09-15,Ramirez-Thompson,UnitedHealthcare,Lipitor
+14163,77.53511307754843,stePhEN fisHEr,Asthma,2021-10-26,Frye-Perez,UnitedHealthcare,Ibuprofen
+14359,50338.663271803634,DaNiEl dAvis,Arthritis,2023-10-25,"and Oliver Stevenson, Hill",Medicare,Penicillin
+14399,51294.319556848015,DIANe MorRis,Hypertension,2020-07-24,Oneill-Anderson,Blue Cross,Lipitor
+14461,50868.90907443847,NaThAN neAL,Hypertension,2020-01-01,Ortiz-Hayes,Cigna,Aspirin
+14492,51722.12273936527,wilLiAm brOwN,Hypertension,2019-05-14,"Pierce and Miller James,",Cigna,Lipitor
+14534,-26.112523116277544,LiSA rOBInSoN,Arthritis,2022-12-29,Chandler PLC,Cigna,Penicillin
+14549,486.4353498098821,roBeRt ESpINoZA,Arthritis,2021-09-10,Smith-Rodriguez,UnitedHealthcare,Paracetamol
+14821,313.8755358884428,stEVEn HaLL,Arthritis,2019-07-11,Inc Watson,Blue Cross,Penicillin
+14829,51431.97717903087,Erin HaNSen,Asthma,2021-10-25,Inc Torres,Medicare,Ibuprofen
+14904,50394.58737200339,seAN GomeZ,Hypertension,2022-06-08,Tucker PLC,Cigna,Penicillin
+14924,383.87901916247984,cYNthia conleY,Arthritis,2019-06-24,Vazquez Sons and,Aetna,Aspirin
+14934,50633.108855821534,JOSHuA daVIS,Hypertension,2022-07-10,Sanchez-Brown,Blue Cross,Aspirin
+15168,153.50422842909393,MolLy sims,Diabetes,2020-04-06,"and Reynolds, Pope King",Aetna,Lipitor
+15298,23.72792960267975,tOM Dillon,Cancer,2021-06-12,Hebert-Wells,UnitedHealthcare,Paracetamol
+15320,50502.2720228874,adaM bell,Diabetes,2024-01-26,Caldwell-Boyd,Aetna,Ibuprofen
+15340,51066.98403997139,PaTRick claY,Asthma,2021-10-05,Wiley-Patterson,Medicare,Lipitor
+15542,-135.7190734771532,AsHLEy rAmSey,Cancer,2019-05-30,Barker-Mitchell,Blue Cross,Penicillin
+15628,51139.3568215758,STEVEn nOVAK,Obesity,2020-03-05,Long Ltd,Cigna,Penicillin
+16110,50733.73822528349,deboRAH nEAL,Diabetes,2023-09-20,Parker-Richards,Cigna,Penicillin
+16156,-308.584268826939,JOhN fERRELl,Hypertension,2019-05-20,Inc Spencer,Medicare,Paracetamol
+16219,50648.1792435409,KaREn sCOTT,Arthritis,2024-02-28,Long-Brown,Medicare,Paracetamol
+16361,50466.77326408254,SaRAH whiTE,Diabetes,2021-10-17,Group Lutz,Blue Cross,Ibuprofen
+16426,50896.059485836326,ChRiStINA veLAzquEz,Cancer,2020-03-23,"Mcintosh Wilson and Daniel,",Cigna,Penicillin
+16427,50986.677789935406,saraH cHaRLes,Obesity,2022-05-10,"Ward Davis, and Palmer",Cigna,Ibuprofen
+16471,50372.01684130797,Johnny pAcHEco,Arthritis,2021-08-31,Frederick Group,Cigna,Lipitor
+16495,51037.4802609312,LaUra GArcIA,Arthritis,2021-11-26,Ellis-Little,Aetna,Paracetamol
+16844,50652.3978286244,CAroLYN waRd,Asthma,2019-08-01,French-Boone,Blue Cross,Aspirin
+16923,50929.60080544264,jeNNA SULLIvaN,Asthma,2023-01-31,Sons and Owens,Medicare,Ibuprofen
+17077,436.28827670972976,nathan rIchMoNd,Diabetes,2021-03-05,"Ware, and Tate Mitchell",Blue Cross,Penicillin
+17355,-214.6054205789669,cHrIsTOpher hAMiLToN,Asthma,2023-01-09,Brock Group,Medicare,Ibuprofen
+17450,50737.45029481245,wILliam Mcmahon,Hypertension,2020-05-30,"and Knox Butler Perkins,",Aetna,Paracetamol
+17496,50819.8609810692,NAncY rOLlINs,Hypertension,2020-07-02,Huffman-Marks,Blue Cross,Aspirin
+17642,-892.270140236842,AntHoNy MIlLEr,Arthritis,2020-01-17,"Pitts, Hernandez and Wilson",Cigna,Aspirin
+17651,50604.73330482619,JEfFRey RoberTS,Diabetes,2022-01-08,PLC Garza,Medicare,Aspirin
+18027,51306.63052380713,ErIk FraNk,Obesity,2020-08-04,Smith-Hebert,Blue Cross,Aspirin
+18043,50374.08061916728,eRICa HendeRsOn,Asthma,2021-04-17,Whitehead-Olsen,Cigna,Penicillin
+18199,50926.21238386607,DEnniS baILeY,Asthma,2020-04-27,Gallegos-Lucero,Aetna,Penicillin
+18220,68.90974653982539,JONaTHan KellEy,Hypertension,2023-08-26,Wilson-Castro,Blue Cross,Aspirin
+18244,435.5654504552647,ChRisTOpher thORNTon,Diabetes,2021-02-04,Gentry-Jones,Medicare,Paracetamol
+18273,50530.73890388925,CInDY LarSon,Obesity,2022-11-08,Tate Group,Aetna,Paracetamol
+18645,50756.95889622814,JuStin woOD,Cancer,2021-04-18,Ltd Clark,Cigna,Ibuprofen
+18677,51198.11850683697,matthEW mArtINEZ,Diabetes,2019-10-14,LLC Walsh,UnitedHealthcare,Paracetamol
+18689,323.8200829291429,ROBeRta mILLER,Cancer,2022-07-20,PLC Medina,Blue Cross,Lipitor
+18712,51350.51280585173,jOy AlLEN,Hypertension,2022-10-23,Cabrera-Baker,UnitedHealthcare,Aspirin
+18718,560.3805499061419,saMantha PatTeRsOn,Cancer,2022-09-11,Roberts Sons and,Aetna,Aspirin
+18855,50715.34170042876,nAnCy raMOs,Diabetes,2023-05-25,Cook PLC,Blue Cross,Ibuprofen
+19337,50711.72714521877,JUlie MerRitT,Arthritis,2020-08-07,Silva-Sanchez,Cigna,Ibuprofen
+19436,50773.79245247566,olivIa sMIth,Arthritis,2021-05-02,Jackson-Thomas,Blue Cross,Paracetamol
+19687,50728.80688257036,iAN WRIGHT,Hypertension,2024-03-29,Sanchez-Brown,Aetna,Paracetamol
+19768,51958.13023616963,Stacy MCcaLl,Hypertension,2023-09-21,Group Peterson,Medicare,Paracetamol
+19939,51316.62125631919,tHERESA JOHNsoN,Obesity,2021-10-23,Group Glover,Aetna,Ibuprofen
+19976,50542.14680160785,mary WilsoN,Diabetes,2023-06-10,Kelley Group,Medicare,Lipitor
+20033,246.70037939798885,JasOn SuTtON,Cancer,2022-06-08,Camacho-Arnold,UnitedHealthcare,Ibuprofen
+20100,-556.1150841881085,LisA cLARk,Cancer,2023-03-06,Walters PLC,Aetna,Ibuprofen
+20560,50415.25352290608,shawN mcCOY,Hypertension,2024-03-01,LLC Santos,Blue Cross,Lipitor
+20766,50715.87715840811,heAThER younG,Asthma,2022-07-22,"Hernandez, Pope Garcia and",Cigna,Ibuprofen
+20836,51102.17887422375,JEsSIca MoNroe,Obesity,2021-11-11,"Williams, Morales Lopez and",Cigna,Paracetamol
+21027,184.04166671585267,chriStoPher monTgoMERy,Asthma,2021-10-14,Group Cardenas,Cigna,Ibuprofen
+21029,272.34879930981674,kEiTh herNaNdez,Diabetes,2019-07-16,Mathis Inc,Blue Cross,Aspirin
+21070,373.02547967299256,viCtOriA SCOTT,Arthritis,2022-11-13,"Rosales Smith and Rivera,",UnitedHealthcare,Ibuprofen
+21131,51280.44637693383,NICholAs owen,Diabetes,2020-10-04,Patterson-Smith,Cigna,Aspirin
+21132,-224.6324173758508,miChAel CAsTAneda,Diabetes,2023-02-14,"Huber, Rodriguez Chapman and",Medicare,Penicillin
+21134,50690.281104664566,brAnDoN DURAN,Diabetes,2019-12-07,Ltd Nicholson,UnitedHealthcare,Penicillin
+21275,-32.34872934198097,JoSEPH marTInez,Asthma,2021-01-05,"King and French Ramirez,",UnitedHealthcare,Aspirin
+21295,51174.74265397622,lydiA lIttLe,Cancer,2019-09-10,Sons and Cooper,UnitedHealthcare,Ibuprofen
+21528,50535.79088509604,cLIffOrD SimPSOn,Hypertension,2020-10-29,Mccoy-Hendrix,Medicare,Penicillin
+21625,99.93357858646812,jILL gOnzAleZ,Asthma,2021-06-09,Abbott-Ferrell,Blue Cross,Lipitor
+21639,391.5511596456847,hayleY raNDALL,Diabetes,2023-04-18,Williams-Freeman,Cigna,Penicillin
+21694,50583.79955682306,courTNEY chAng,Cancer,2020-08-28,Li Inc,Cigna,Paracetamol
+21744,-100.60360590173492,JAsoN owEn,Hypertension,2020-01-27,Crawford Group,Blue Cross,Paracetamol
+21762,-211.28373744143323,NicoLE HURst DVm,Obesity,2021-04-19,Warner-Watts,UnitedHealthcare,Paracetamol
+21986,280.39068425657547,AndREw meDInA,Hypertension,2022-07-06,Cruz-Evans,Cigna,Aspirin
+22149,314.0601422123645,AUStin CHUrCH,Cancer,2020-06-19,Farmer Ltd,Aetna,Lipitor
+22224,50407.50376484125,daVId yu,Diabetes,2020-10-03,Sanchez-Nelson,UnitedHealthcare,Paracetamol
+22272,-676.8525016635979,gABrieLlE deCkER,Arthritis,2022-11-07,Diaz-Bishop,Cigna,Penicillin
+22285,491.26194892734816,rYaN DUNlAp,Arthritis,2022-09-09,Williams-Turner,Cigna,Lipitor
+22382,51055.70560747612,hOllY miLler,Diabetes,2021-09-20,Adams-Harrington,Aetna,Paracetamol
+22457,518.9116854665823,rusSeLL CLinE,Diabetes,2021-12-21,Spencer-Webb,UnitedHealthcare,Penicillin
+22519,50802.08931801587,kaTIE mIlleR,Obesity,2021-03-06,Edwards-Hendrix,Medicare,Paracetamol
+22528,469.5252708722162,THOmas ReYEs,Hypertension,2021-02-24,"and Anderson, Richards Benson",UnitedHealthcare,Paracetamol
+22844,51018.72672636503,AnThONy wiLLIamS,Asthma,2022-09-21,"Edwards Spencer, Rodriguez and",Blue Cross,Penicillin
+23026,-130.86753440565735,sUsAn eLLis,Hypertension,2019-12-05,Anderson-Ball,UnitedHealthcare,Lipitor
+23264,50651.67027467736,mICHElE BArReTt,Arthritis,2022-09-19,Proctor Ltd,Aetna,Penicillin
+23418,457.730710240999,SHaRoN IRWIN dDs,Cancer,2023-11-20,Anderson-Anderson,Cigna,Aspirin
+23476,51661.01203312709,pAmElA WhItE,Hypertension,2021-05-14,Lester-Park,Medicare,Penicillin
+23693,551.7021900574905,juAN JOhnsoN,Arthritis,2020-11-25,"Smith Baxter, Ayala and",Blue Cross,Lipitor
+23737,317.81594547593363,CaRLOs lyOnS,Asthma,2019-12-21,"Hartman, Shepherd and Garcia",Medicare,Paracetamol
+23946,51280.99294571046,GaBRIel hARris,Asthma,2022-05-07,Vincent-Hernandez,UnitedHealthcare,Aspirin
+24184,50410.14638780874,rOBeRT HArvEy,Asthma,2021-05-22,Rogers LLC,UnitedHealthcare,Aspirin
+24237,50840.27571996674,brUCE eLliS,Diabetes,2023-04-07,Garcia-Palmer,UnitedHealthcare,Ibuprofen
+24258,50310.40558509211,LaURA RaMIrez,Hypertension,2023-12-25,Duncan-Aguilar,UnitedHealthcare,Penicillin
+24286,-233.93072820003025,hEaThER bRyAnt,Asthma,2021-02-26,Scott Group,UnitedHealthcare,Penicillin
+24446,430.08639852667966,miChaEl ELliS,Obesity,2023-10-13,"King and Yates Fernandez,",Aetna,Aspirin
+24739,50314.74447722042,CHrisTinE JOhnsoN,Hypertension,2023-01-28,Nixon Ltd,Cigna,Lipitor
+25255,50505.81297177773,aDaM wATkins,Hypertension,2020-08-05,Hernandez-Rhodes,Medicare,Paracetamol
+25687,299.71615615425776,evan pRice,Asthma,2023-07-20,"Roy Reid Peters, and",Cigna,Aspirin
+25693,51022.227442642405,MichAEl Ho,Asthma,2021-05-23,Moreno-Morgan,Cigna,Lipitor
+25819,144.51058356507542,ANtHONy BURNS,Hypertension,2022-03-13,and Patterson Sons,Cigna,Ibuprofen
+25868,-124.64903599266586,ricaRDo ReYnOLds,Obesity,2019-11-20,"Wyatt Murphy, and Gonzales",Aetna,Lipitor
+25876,51119.45300922629,LYnn tuRneR,Asthma,2020-01-24,"Morris, Smith and Duncan",Aetna,Aspirin
+25907,-68.31962076111336,MAtThew siMMons,Cancer,2023-06-03,Smith Group,Aetna,Ibuprofen
+25911,-577.7291067117392,wHITNEy coopeR,Obesity,2019-08-20,and Sons Burns,UnitedHealthcare,Aspirin
+26011,51419.1548416214,ANNe lEE,Asthma,2023-06-21,Bishop Ltd,Cigna,Aspirin
+26103,305.3335400133151,monICa RoDrigUEz,Obesity,2023-03-01,Inc Nguyen,Aetna,Ibuprofen
+26259,342.9423751406707,jonATHaN wOlF,Asthma,2023-04-26,PLC Hill,Medicare,Penicillin
+26523,51017.32523739917,luKE THoMAS,Cancer,2022-03-12,and Sons Reid,Aetna,Lipitor
+26532,50810.901569590445,jEFfREY gordon,Arthritis,2022-12-13,"and Lopez Miller, Mccarty",Blue Cross,Penicillin
+26563,183.1101897562139,mElIssa grAY,Obesity,2019-06-11,Barker and Sons,Blue Cross,Penicillin
+26647,50388.510514400674,LiSA AndeRsoN,Asthma,2022-08-18,Lopez-Kim,Cigna,Lipitor
+26874,50782.444761977706,BrAD paYne,Diabetes,2020-07-07,Sons and Weber,Blue Cross,Lipitor
+27096,51093.106288579205,kIMBErLy HOwe,Diabetes,2020-07-16,Green PLC,Aetna,Lipitor
+27128,50482.301248911375,dANny costa,Hypertension,2020-01-26,Le-Randolph,Blue Cross,Aspirin
+27176,538.7869792201598,MArK luCAS,Cancer,2021-01-22,Hamilton-Johnson,Aetna,Paracetamol
+27198,-43.29174791268042,jOhN yOuNG,Hypertension,2023-10-25,"Castro Robertson, and Cook",Blue Cross,Aspirin
+27266,51415.25787151488,aShLeY mCkeE,Obesity,2024-02-07,Brewer-Washington,Aetna,Ibuprofen
+27635,552.4711314531744,JOSe DOylE,Asthma,2023-03-21,LLC Garcia,Medicare,Paracetamol
+27649,-53.83208587117724,mArK STONe,Diabetes,2022-10-10,Cole-Parks,Cigna,Aspirin
+27703,-532.761118538413,FReDeRICk MooRE,Obesity,2019-10-15,Miller Group,Cigna,Aspirin
+27777,198.63367034065595,kelLY GArCiA,Obesity,2022-09-10,Barrett PLC,UnitedHealthcare,Lipitor
+27791,400.0302491190881,JAMEs laRa,Arthritis,2022-12-16,Baker-Ellis,UnitedHealthcare,Lipitor
+27827,493.84080003904296,daNielLe baRneS,Diabetes,2022-02-25,"and Clark Simmons, Ford",Medicare,Lipitor
+27860,51614.05294084891,OlIviA MoralEs,Arthritis,2021-03-06,Park LLC,Medicare,Ibuprofen
+27888,120.81641999674856,SUSAN goOdmaN,Asthma,2020-03-08,Gilmore LLC,Blue Cross,Paracetamol
+27928,50621.32349424558,rOberT FOster,Obesity,2021-10-22,Lee PLC,Cigna,Paracetamol
+28190,51006.82897146703,pAUl sWEeNeY,Hypertension,2019-06-15,Group Simpson,Blue Cross,Penicillin
+28239,50362.71143209936,julie mOoRE,Hypertension,2023-12-21,Group Reid,Aetna,Paracetamol
+28252,50902.019047186055,michaEl lANE,Arthritis,2020-04-15,Dillon-Love,Blue Cross,Aspirin
+28260,-599.2653585070751,sTEpHEn chan,Cancer,2024-03-05,Jones-Smith,Cigna,Penicillin
+28351,51315.776862031606,kIMbErLy maHoNEy,Cancer,2020-10-28,Grimes-Jackson,UnitedHealthcare,Aspirin
+28392,51195.55771090402,GeofFrEy cASEy,Asthma,2023-07-01,Ltd West,Cigna,Ibuprofen
+28582,51314.46557448548,jAMEs lam,Asthma,2023-12-26,Mejia-Hayes,Aetna,Penicillin
+28663,50944.34718713125,LISa HOrton,Cancer,2019-07-11,Robinson-Roth,UnitedHealthcare,Paracetamol
+28715,50416.93724252191,lIsA WiLSon,Arthritis,2023-06-10,Howell Ltd,UnitedHealthcare,Penicillin
+28940,494.9389252906244,BRiTtNey MErCaDo,Hypertension,2022-05-31,Stanley-Johnson,UnitedHealthcare,Paracetamol
+29064,330.69564545868184,SUZaNNE BryAn,Asthma,2020-02-02,"Smith Warren Mitchell, and",Medicare,Lipitor
+29181,-887.0242189947885,elIzABETH thOMPson,Cancer,2023-12-11,"Fitzpatrick, Nielsen and Mcdonald",Aetna,Ibuprofen
+29314,50585.55591030284,ANnA SWeEnEy,Obesity,2023-06-17,Smith Ltd,Medicare,Lipitor
+29375,50723.7701818125,MIcHael STuaRt,Hypertension,2020-05-11,Mcbride-Mccullough,Medicare,Ibuprofen
+29484,-1316.6185812949816,tErRy WILSOn,Diabetes,2024-02-19,"Medina and Elliott Stewart,",Aetna,Paracetamol
+29603,50756.57693768446,DaNiEl JOHnsoN,Hypertension,2019-10-14,Sons and Simpson,UnitedHealthcare,Paracetamol
+29648,50534.47204535533,JuLIAN broOKs,Cancer,2021-07-19,Hunter Group,Aetna,Paracetamol
+29656,50650.69902323966,stephen kIRK,Hypertension,2023-12-23,Group Solis,Medicare,Ibuprofen
+29808,253.423607341708,TErRy ChaNDLER,Diabetes,2021-06-18,"and Parker, Juarez Ochoa",Aetna,Penicillin
+29874,183.4795832602881,heAThEr rAmirEZ,Diabetes,2019-08-18,Hester Ltd,Medicare,Lipitor
+29970,51015.483767327016,DaNIELle CHArlEs,Obesity,2019-09-11,"Barrera Braun and Powell,",Cigna,Lipitor
+30006,414.274416196876,RebECCa lEE,Cancer,2021-10-03,"and Turner Powell, Keller",Medicare,Aspirin
+30154,64.47936006219493,GreGoRy EDwarDS,Arthritis,2023-09-08,"Jones and Barnes Hall,",Cigna,Penicillin
+30174,50666.40305579703,EmiLY CALlahAN,Obesity,2020-12-08,LLC Cruz,Aetna,Aspirin
+30280,340.3475684733244,dAviD HAMilton,Asthma,2023-06-07,Ltd Dickerson,Aetna,Ibuprofen
+30334,50432.98973666851,CoLe BURNS,Obesity,2023-12-28,Schmidt-Wheeler,Blue Cross,Lipitor
+30390,50687.82859646523,meliSSA FaRMER,Hypertension,2022-08-05,Adams-Hinton,Medicare,Ibuprofen
+30418,50529.41285012707,mArIE ROdRIGuEz,Cancer,2022-09-22,Sandoval Group,Medicare,Paracetamol
+30496,392.1403726280678,ChRiS RaMIreZ,Asthma,2021-06-30,Barnes PLC,UnitedHealthcare,Lipitor
+30603,50622.22589311412,rOgEr sWANsON,Cancer,2021-08-09,"Ramirez and Castro, Fitzpatrick",Cigna,Lipitor
+30618,-75.62019400102645,PatRick pErrY,Hypertension,2022-03-26,Foster-Clements,UnitedHealthcare,Aspirin
+30764,50317.710456026296,mITchell sChneiDEr,Cancer,2021-11-02,"and Sandoval Reed Ellis,",Blue Cross,Lipitor
+30813,-317.63292074791275,JuaN oSBOrNE,Diabetes,2021-04-28,Garcia-Erickson,Blue Cross,Ibuprofen
+30819,136.00779435124105,lIsA LaWsOn,Asthma,2019-06-24,Brooks-Murphy,Cigna,Ibuprofen
+30871,321.9663769068768,nAthAN CARDeNaS,Obesity,2020-02-20,"and Rodriguez Santana Morrison,",Blue Cross,Ibuprofen
+30894,-90.07890133274668,bREnDA PArrISh,Diabetes,2024-04-14,"and Dennis, Mcguire Johnston",UnitedHealthcare,Penicillin
+31158,50515.02485393252,chRiSTInE REynOLds,Diabetes,2022-09-04,Sparks PLC,Blue Cross,Penicillin
+31258,50759.67760072336,DiAna MaRtiN,Arthritis,2023-02-12,"and Duarte Smith Richard,",Medicare,Aspirin
+31704,219.2609083714359,JeNnifeR LE,Obesity,2019-12-20,Ryan-Black,Cigna,Paracetamol
+31818,50413.67475299318,rebECca DiCkeRson,Obesity,2023-04-18,Trujillo-Greene,Aetna,Penicillin
+31853,51052.55204879012,keNdRa sOTo,Cancer,2024-01-16,Pugh-Acevedo,Aetna,Ibuprofen
+31892,50424.21810465778,CrYstAL wALKEr,Obesity,2021-12-14,"Barnes, Pollard and Mueller",Blue Cross,Penicillin
+31954,51174.59571039487,nICHoLaS CHrIsTenSEN,Asthma,2020-12-03,Jenkins-Wall,Medicare,Ibuprofen
+31988,50548.186298310575,JohN wAllaCE,Obesity,2021-08-07,PLC Clay,UnitedHealthcare,Lipitor
+32140,369.8629914841339,jOrDaN paUl,Asthma,2023-06-20,Walker-Nichols,Blue Cross,Lipitor
+32148,50372.94786653239,KATIe StepheNs,Obesity,2021-01-26,Vasquez-Wall,Medicare,Lipitor
+32194,50962.3539175301,PaiGe halEY,Hypertension,2022-09-04,"Lee, and Nicholson Ewing",Medicare,Aspirin
+32232,50676.22308137175,SheILA taYLOR,Asthma,2019-09-14,"Cannon and Marquez, Mcguire",Blue Cross,Lipitor
+32267,50992.1756550117,jOHnAtHan hUGhEs,Diabetes,2021-05-05,Smith Ltd,Blue Cross,Aspirin
+32491,51531.96456324429,gREGORY SHANnoN,Hypertension,2020-02-28,Perez-Wagner,Medicare,Ibuprofen
+32668,50923.35623211307,TraCY Lane,Arthritis,2023-12-07,Pearson PLC,Blue Cross,Ibuprofen
+32873,-23.866729145456247,meLissA diAz,Hypertension,2019-06-06,Hill-Salinas,Aetna,Ibuprofen
+32926,51975.96813526631,pAmElA NoRmAn,Arthritis,2023-04-22,"and Small Stephens Harrington,",Blue Cross,Aspirin
+33026,51633.85843476792,JAsON RodRigUeZ,Arthritis,2024-02-14,"Thomas, Clark and Keith",Medicare,Lipitor
+33075,113.4036815584468,VAleRiE WeEks,Hypertension,2020-02-01,"Hogan Kelley and Frye,",Blue Cross,Penicillin
+33117,52154.23772187824,JUstIn CLark,Cancer,2019-05-30,Ruiz-Anthony,UnitedHealthcare,Aspirin
+33120,50725.17877082423,daVId fRENCH,Arthritis,2022-03-15,"Taylor, and King Lopez",Cigna,Aspirin
+33173,422.4817858379819,sAmAntha gilBeRT,Arthritis,2020-06-01,"and Fritz Vazquez, Parrish",Medicare,Aspirin
+33234,51452.80479226108,MrS. LISA monToYa,Arthritis,2019-11-20,Inc Hernandez,Aetna,Aspirin
+33273,50576.94275247496,ANdRE foRD,Cancer,2020-05-15,Johnston-Lawrence,Cigna,Penicillin
+33408,51026.36393078652,hAlEy RIggs,Obesity,2021-07-05,"Tanner and Wilson Espinoza,",Aetna,Paracetamol
+33433,-600.5007539360529,maRisSa roDrigUEz,Arthritis,2022-08-20,"Kim and Ellis, Bennett",Cigna,Paracetamol
+33467,-952.8311939470034,mRS. MICHeLle cLaRk Dvm,Asthma,2019-08-23,Bruce Group,Cigna,Penicillin
+33497,50870.16775118528,KylE CaRPENtEr,Arthritis,2020-07-05,Parker-Castro,Medicare,Ibuprofen
+33654,-492.17838655912806,mrs. andrea DAvIS PHD,Hypertension,2024-03-26,"Poole, Poole Mendoza and",Aetna,Aspirin
+33699,-855.8042837272465,WillIAM GArcia,Obesity,2020-03-26,"and Wright, Pham Nguyen",Medicare,Lipitor
+34195,50650.46994017808,RaYmOND WarnEr,Cancer,2022-04-11,and Pearson Sons,Medicare,Ibuprofen
+34243,-591.9174186712132,dAnIel dRaKe,Hypertension,2020-04-24,Carr Ltd,Aetna,Lipitor
+34304,-38.96615157405654,aLExanDeR MArTiN,Hypertension,2021-09-24,"Carter, and Nguyen Snow",UnitedHealthcare,Lipitor
+34357,50646.1092265071,jaIME gonZaLes,Hypertension,2019-06-14,Stanton-Adams,Medicare,Penicillin
+34368,52102.24088919256,sCotT pOWElL,Cancer,2019-05-20,George-Gonzalez,Cigna,Ibuprofen
+34448,153.4855008689815,joSePH HOLlANd,Obesity,2023-06-27,Schmitt-Jones,UnitedHealthcare,Lipitor
+34485,157.38226970075107,KEllY wALtER,Arthritis,2021-03-05,"and Bentley Hall Johnson,",Blue Cross,Aspirin
+34552,50775.896675551245,chriSToPHEr DAVIS,Diabetes,2023-11-30,"Cook and Smith, Ward",UnitedHealthcare,Lipitor
+34567,51293.41204197734,aNnE LeE,Arthritis,2021-01-31,Alvarez-Craig,Cigna,Aspirin
+34613,52373.03237424183,kARen klInE,Cancer,2021-06-19,Hernandez-Morton,UnitedHealthcare,Penicillin
+34755,50878.92054311462,jOshua GaRCIA,Asthma,2019-07-16,"Summers Cross Lopez, and",Blue Cross,Paracetamol
+34874,50780.70685246831,chaD cURtiS,Obesity,2023-04-05,Ltd Jones,Cigna,Penicillin
+35336,51057.19740816928,BrITTany gRiffIn,Obesity,2022-06-29,Lewis-Williams,Medicare,Penicillin
+35409,504.73875407294406,RoBERt wATkins,Cancer,2024-02-09,"and Lawson, Hampton Carpenter",Medicare,Paracetamol
+35476,-271.7164063852456,MichaeL MATtheWs,Obesity,2019-07-16,Hall PLC,Blue Cross,Aspirin
+35638,177.5178036390604,ANDReW lEe,Hypertension,2021-07-20,Pitts Ltd,Cigna,Lipitor
+35679,50407.641279875046,RObeRt grAHAm,Cancer,2021-11-26,Shaw Sons and,Aetna,Ibuprofen
+35788,50737.20807926513,JeSSICa tayLOr,Cancer,2022-04-04,"Murphy, and Mills Callahan",Cigna,Lipitor
+35921,-557.0147000817205,madiSoN THomAS,Obesity,2019-05-24,"Logan Caldwell, and Chavez",Aetna,Paracetamol
+35949,396.9928705565151,diaNe PiERce,Cancer,2020-06-15,"and Johnson, Weber Olson",UnitedHealthcare,Ibuprofen
+36121,50371.84472592438,aNIta SMITh,Cancer,2020-05-26,Group Cruz,Blue Cross,Paracetamol
+36187,50653.84248216351,SARA CARtER,Arthritis,2021-02-23,Martinez-Williams,Blue Cross,Paracetamol
+36301,50405.040651952746,JaMES TOrREs,Arthritis,2020-12-14,"Stone, Ingram and Deleon",UnitedHealthcare,Penicillin
+36336,528.6678149841403,kEnneth lARseN,Obesity,2021-02-19,Tucker Inc,Cigna,Aspirin
+36349,52764.276736469175,tOdd CARrILlO,Hypertension,2023-09-08,Griffin Group,Blue Cross,Ibuprofen
+36404,50934.50669083223,jOSHUA ROAch,Asthma,2021-02-12,White-Soto,Aetna,Ibuprofen
+36407,51336.22120953535,cHrIsTOPheR RIvERA,Asthma,2022-12-19,"Santiago and Russo, Wood",Cigna,Ibuprofen
+36450,50881.65589102245,KylE PennINGToN,Arthritis,2023-06-11,"and Wagner, Marshall Burns",Blue Cross,Ibuprofen
+36575,51297.5723022844,JuLIE LE,Arthritis,2022-09-05,"Daniels and Mcpherson, Baker",UnitedHealthcare,Lipitor
+36994,50999.06563473875,SandRa cOX,Cancer,2023-04-01,"and Edwards Phillips, Jarvis",Aetna,Ibuprofen
+37117,51634.09983523182,jOHn pheLpS,Asthma,2022-10-08,Stein-Watts,Blue Cross,Aspirin
+37445,129.43136041403386,KYlE doylE,Hypertension,2020-08-09,"Wise Scott, Ramirez and",Cigna,Lipitor
+37496,-136.1646876472164,WaltEr fRench,Asthma,2023-08-05,Lyons-Casey,UnitedHealthcare,Aspirin
+37510,50557.81244107418,STePhAnIE SmITH,Diabetes,2020-03-23,Ford-Fisher,Blue Cross,Penicillin
+37816,-37.26774848186778,CraiG SalazaR,Diabetes,2022-01-18,Group Miller,UnitedHealthcare,Aspirin
+37845,50564.18124866002,JAmeS tErREll,Arthritis,2023-12-11,Ltd Perez,Aetna,Paracetamol
+37856,50327.74970052589,GregORy anDeRSoN,Cancer,2021-03-26,Newton-Santiago,Cigna,Aspirin
+37862,193.55954846387883,mEgAN bRoWn,Hypertension,2022-06-13,Willis-Hurst,Blue Cross,Ibuprofen
+37863,-230.57928253828663,mOLLy TAPIA,Hypertension,2024-04-15,"and Rosales, Macdonald Hanson",UnitedHealthcare,Penicillin
+38058,9.238787497393332,weNdy diLLOn,Cancer,2023-06-16,"Perez Hoover, Moore and",UnitedHealthcare,Lipitor
+38102,-407.8008225441092,KaRen WIllIAMS,Asthma,2021-10-07,Smith-Cannon,Cigna,Aspirin
+38123,-1277.6453371498349,CaLVIN cAmpOS,Cancer,2023-12-15,Clements-Bowman,Medicare,Ibuprofen
+38134,51899.01547695712,AmANDa bakER,Cancer,2023-12-08,Davis PLC,Aetna,Aspirin
+38313,52024.72644288463,TOm smItH,Obesity,2022-09-02,"Briggs Walker Martinez, and",Cigna,Penicillin
+38641,170.74858160129713,jeRemy HUGheS,Asthma,2019-06-21,"Singleton Ryan, and Wilson",UnitedHealthcare,Penicillin
+39009,50995.0401168388,LARRY roSs,Arthritis,2019-07-26,Boyd-Cook,Blue Cross,Penicillin
+39020,221.50653029425848,rYaN WHITE,Diabetes,2024-04-11,"Howell Chandler and Davis,",Aetna,Aspirin
+39058,51714.30087099009,raCHeL SIMmons,Asthma,2022-04-26,Stephens Ltd,UnitedHealthcare,Ibuprofen
+39183,50487.15300347762,wILliAM dIXON iII,Diabetes,2022-06-30,Perez-Rivera,Aetna,Lipitor
+39222,-786.6247164899378,DoNNa PrOctor,Obesity,2023-11-28,Jones PLC,Aetna,Paracetamol
+39271,50572.91377972376,ThOMAs SMItH,Asthma,2021-10-09,Gordon LLC,Aetna,Aspirin
+39278,50762.5283422442,MaTthew TyleR,Asthma,2019-11-24,Lopez Group,Cigna,Ibuprofen
+39300,-967.5947058534572,joSEPH StEveNs,Obesity,2023-01-30,Schneider and Sons,Cigna,Ibuprofen
+39349,50418.855996092,jAMIE Ramos,Hypertension,2021-10-19,Flowers LLC,Cigna,Ibuprofen
+39579,50937.25033273697,JONAthaN sANDeRs,Diabetes,2021-03-12,Graves and Sons,UnitedHealthcare,Penicillin
+39666,50614.99645268521,JEFFREY rAYMOND,Arthritis,2023-07-06,Pearson-Henderson,Cigna,Penicillin
+39988,386.860477626029,AmBEr hoDgES,Cancer,2023-09-08,"Osborne Smith, Young and",UnitedHealthcare,Paracetamol
+40057,-860.6179870790852,elIZaBEtH fLORes,Diabetes,2023-06-26,"Vincent Bailey and Williams,",Cigna,Lipitor
+40303,50797.34803235567,JUan bALl,Obesity,2021-10-19,Wallace PLC,Blue Cross,Lipitor
+40459,-1015.6978557309636,maTThEw GReen,Obesity,2022-12-20,"Rogers Watts, Taylor and",Aetna,Paracetamol
+40469,50534.83011034275,johN hIll,Obesity,2022-11-25,"Conrad and Allen, Hernandez",Cigna,Penicillin
+40633,236.0546806634653,rAnDY mURphY,Asthma,2022-01-03,Shea-Schroeder,UnitedHealthcare,Paracetamol
+40649,51181.56492697047,CiNdY ortEga,Arthritis,2022-08-07,"Williams and Burch Gonzalez,",Medicare,Aspirin
+40806,94.21849727695644,CHaRLeS aVILA,Cancer,2021-09-16,Silva-Walsh,Aetna,Paracetamol
+40858,347.8300188402188,AmY gaIneS,Arthritis,2023-07-05,Williams-Barber,Blue Cross,Ibuprofen
+40873,51731.65988393204,jiLL DUDLey,Cancer,2024-02-29,Aguilar PLC,Aetna,Aspirin
+41004,50375.775720502825,cHrIsTOpher HuDSON,Arthritis,2019-10-25,and Valdez Sons,Aetna,Penicillin
+41027,-416.91482437649233,SUSAn ELlisOn,Asthma,2022-08-28,Johnson-Todd,Medicare,Aspirin
+41078,-97.85311733752314,TimOTHy Ford,Diabetes,2020-08-08,Anderson-Moore,UnitedHealthcare,Paracetamol
+41154,399.6015121775447,daViD Banks,Asthma,2021-01-04,Hood Ltd,Aetna,Penicillin
+41222,50566.3621218034,MICHAEL wiLLIAms,Arthritis,2024-03-08,Haas and Sons,Cigna,Penicillin
+41315,-964.798619193306,MADelINE tHomAS,Arthritis,2022-02-08,Moore PLC,Aetna,Paracetamol
+41359,50365.72395223353,paTRicIA tHOMpsoN,Obesity,2020-01-14,Torres-Smith,Cigna,Paracetamol
+41447,50691.170711903535,gLORia adaMS,Arthritis,2022-06-24,Smith-James,Medicare,Lipitor
+41749,-311.75562525645955,BrYaN riOS,Cancer,2022-04-10,Miller PLC,Cigna,Paracetamol
+41751,107.33424300639194,KEVIn clARKE,Hypertension,2022-12-18,Oconnor-Ross,Cigna,Penicillin
+41870,50471.19045219361,MEliSsA greEn,Arthritis,2021-03-11,Dickerson-Wilson,Aetna,Ibuprofen
+41923,51122.13101278357,kim loVE,Hypertension,2023-10-14,"Morris, and Perez Robinson",Medicare,Paracetamol
+42258,-85.47570763538783,JohNaThaN sMiTh,Arthritis,2020-11-24,Williams Ltd,Cigna,Paracetamol
+42297,-808.4650571113668,veroNICA kelLEY,Cancer,2021-07-12,Roberts-King,Medicare,Paracetamol
+42386,50346.30385201993,sARA HOLlaND,Diabetes,2021-03-15,Ltd Leblanc,Cigna,Ibuprofen
+42399,50593.68890978984,davId ADams,Asthma,2020-03-27,Inc Perez,UnitedHealthcare,Aspirin
+42442,238.7998954245595,shAwn mAttHews,Arthritis,2020-10-12,Group Bauer,UnitedHealthcare,Lipitor
+42451,31.03095545075485,LInDa mATthEwS,Diabetes,2023-08-25,Sons Smith and,UnitedHealthcare,Penicillin
+42465,50335.3965960544,ThoMAS sTEelE,Diabetes,2023-07-27,"Bird and Peterson, Baker",Aetna,Aspirin
+42485,50631.79503716737,BriAN gOnZALez,Obesity,2020-07-16,Fischer-Nash,Medicare,Ibuprofen
+42621,-1520.420554612146,joHn hahN,Asthma,2024-02-24,Ltd Wilson,Cigna,Lipitor
+42632,50340.32307514678,juaN bUSH,Asthma,2023-04-02,Meyer Ltd,UnitedHealthcare,Lipitor
+42781,51169.263704597855,SuMmeR mEndOZa,Obesity,2023-12-17,Wilson-Schaefer,UnitedHealthcare,Lipitor
+42796,50478.82336218987,aLexaNdeR CHaNg,Diabetes,2024-04-11,Simon-Odonnell,Medicare,Aspirin
+42969,50489.83894402612,james LOpeZ,Asthma,2020-12-23,Kelly-Ruiz,Cigna,Paracetamol
+43009,-1306.6621890038814,JoHN MoOre,Asthma,2023-12-28,Group Hansen,Aetna,Lipitor
+43101,-652.181369378297,AMANDA moRgaN,Hypertension,2020-09-27,Petersen-Hernandez,Medicare,Penicillin
+43392,-199.66379451099877,DR. micHaEl MckAy,Cancer,2019-05-31,"Mcconnell and Rios, Clark",UnitedHealthcare,Ibuprofen
+43542,-529.9630057657419,BEttY moOre Md,Obesity,2022-10-13,Aguilar Inc,Blue Cross,Aspirin
+43638,51035.60454250251,MArk JameS,Diabetes,2020-04-02,"Key and Hayes, Mcknight",UnitedHealthcare,Paracetamol
+43641,-872.2311128810588,lISa KEllEY,Cancer,2019-12-30,Phillips Ltd,UnitedHealthcare,Penicillin
+43782,53.93144465760656,PatrIcK pAge,Obesity,2020-12-06,"Smith Payne and Scott,",Blue Cross,Aspirin
+43823,50673.75137843969,Jodi waTsOn,Obesity,2019-07-07,Jones-Jensen,Medicare,Ibuprofen
+43831,-279.8424051402844,jILLiaN sHePherd,Diabetes,2019-12-28,Jones Group,UnitedHealthcare,Penicillin
+43859,50956.84283367299,scOtT MOrRis,Diabetes,2021-03-16,Clark-Hill,Medicare,Ibuprofen
+44019,-226.38112001166,SuSAN sOlIs,Cancer,2020-04-26,Ltd Williams,Cigna,Lipitor
+44040,-1428.843941366914,JOsEPH robBins,Hypertension,2024-02-10,Vaughn PLC,UnitedHealthcare,Ibuprofen
+44323,521.7307170645764,mIchaEL WilLiamSon,Diabetes,2021-11-09,Armstrong-Miller,Aetna,Paracetamol
+44341,51031.72191971081,rAndaLl MElEnDEz,Hypertension,2021-05-31,Downs PLC,UnitedHealthcare,Paracetamol
+44549,-1049.0123411221978,eRIcA woods,Cancer,2022-10-08,LLC Carpenter,Cigna,Lipitor
+44565,-36.21727034931428,DAnIeL DAViD,Obesity,2022-05-25,"Estes and Garza, Carroll",Aetna,Penicillin
+44567,297.93244539937234,BRenDan wiLkiNsoN,Asthma,2022-07-22,"Garza Jordan, and Moore",UnitedHealthcare,Ibuprofen
+44586,51055.85433525208,jacoB McCORMICK,Hypertension,2019-05-28,Shelton Inc,Aetna,Penicillin
+44640,50360.03697163959,LOreTta KanE,Obesity,2021-09-13,"and Davis, Grant Flores",Aetna,Aspirin
+44723,50852.653938658186,tOdD hOFFmaN,Diabetes,2022-10-20,Myers Inc,Medicare,Aspirin
+44770,174.9658746964085,cHrIstINA GOMEz,Arthritis,2023-05-23,"Fitzgerald, and Price Rodriguez",Cigna,Lipitor
+44841,51501.64977280158,MAuriCe dAViS,Obesity,2019-12-17,Thompson Sons and,Cigna,Penicillin
+44886,51098.58428457604,eVaN JAmEs,Obesity,2023-01-30,Stevens-Peck,Blue Cross,Paracetamol
+44891,155.64855710280472,aleJanDRA hAnSON mD,Arthritis,2021-07-22,Group Torres,UnitedHealthcare,Ibuprofen
+44936,51848.20159668146,fred eAtOn,Diabetes,2019-07-13,Clark-Espinoza,Aetna,Paracetamol
+44985,50573.00227153811,CYNTHiA fOrd,Hypertension,2023-04-29,Thomas-Hamilton,Medicare,Paracetamol
+45244,51555.796105351816,KimBERLy SerRAnO,Arthritis,2019-10-29,Ltd Nolan,Blue Cross,Aspirin
+45255,61.44251074274757,AngElA seRRano,Cancer,2019-05-27,"Jenkins, Stephens and Patton",Cigna,Ibuprofen
+45275,51186.59027519519,TravIs JOhnson,Cancer,2019-09-04,"and Thomas Anderson, Wilson",Aetna,Aspirin
+45288,51200.16032086256,SaMUEl LEwIs,Cancer,2022-12-05,"Douglas Evans, and Simpson",UnitedHealthcare,Lipitor
+45321,50534.72771642235,ROnalD sInGletOn,Hypertension,2023-05-27,Mata-Schmidt,UnitedHealthcare,Ibuprofen
+45423,-1129.997175862368,BRian jOnes,Arthritis,2020-03-25,"Lawrence and Cooper Saunders,",Aetna,Ibuprofen
+45596,-614.9455855134909,RYan POTtEr,Diabetes,2022-02-04,Thomas Sons and,Medicare,Penicillin
+45633,480.14256947906256,stEveN oSBorn,Asthma,2022-02-22,Berry-Berg,Aetna,Lipitor
+45715,51086.65873826023,KimBeRLy huGHEs,Cancer,2023-10-06,Bell-Zimmerman,Medicare,Paracetamol
+45777,50798.45549965186,jUstin StUART,Diabetes,2023-06-08,LLC Jimenez,Blue Cross,Penicillin
+45899,462.9393245937911,MiChAEL sPeNceR,Obesity,2019-08-07,Edwards-Tran,Medicare,Ibuprofen
+46022,239.40251185878947,StaCey brancH,Obesity,2021-10-24,"and Dunn, Mathews Anthony",Aetna,Ibuprofen
+46075,50799.300458558864,KIMBerLY taYLoR,Arthritis,2022-05-25,Branch Ltd,Aetna,Paracetamol
+46289,487.0101072419157,NataLIE dANIelS,Obesity,2020-07-06,Ward-Hill,Medicare,Ibuprofen
+46338,509.245106083873,Beth CarR,Asthma,2020-07-25,Barker-Hull,Aetna,Aspirin
+46348,-228.5468538037403,tHoMas PrAtt,Obesity,2021-03-27,"and Wade, Huffman Arnold",Medicare,Paracetamol
+46464,363.6662001315804,GeoRGE mIller,Cancer,2023-02-04,Smith LLC,UnitedHealthcare,Penicillin
+46554,50345.40263166626,KEViN pAcHeCo,Obesity,2019-06-04,"Rogers, Burnett and Brown",Medicare,Penicillin
+46578,51037.374067934994,lISa CooPeR,Arthritis,2023-11-18,Group Watson,UnitedHealthcare,Ibuprofen
+46839,50441.10275588422,marIA curtiS,Diabetes,2020-01-16,Inc Baldwin,UnitedHealthcare,Paracetamol
+46987,-82.76582343731843,joHn HArriS,Asthma,2019-11-27,Weiss-Mills,Medicare,Penicillin
+47004,50702.73856650449,DavID ShePhERD,Diabetes,2024-02-09,Aguirre-Christensen,Cigna,Lipitor
+47171,360.3954004270156,rOY mCDanIEL,Arthritis,2021-11-26,Hill-Trevino,Aetna,Penicillin
+47363,358.7678518751022,brAdLEY copeLAnd,Asthma,2022-09-07,Barrett-Williams,Medicare,Ibuprofen
+47426,193.52454976496165,jEAN rivERA,Cancer,2020-06-22,Hubbard-Lester,UnitedHealthcare,Paracetamol
+47484,-483.708893501303,jaMEs bYrD,Diabetes,2023-12-25,Ayers-Smith,Cigna,Penicillin
+47587,391.4633771029569,EmILY cuNnINGHam,Cancer,2024-01-13,"and Smith, Owens Cross",Aetna,Ibuprofen
+47589,-2008.4921398591305,james lUnA,Cancer,2022-09-22,Juarez-Clark,Aetna,Ibuprofen
+47660,157.55536417057328,LIsA BAIlEY,Asthma,2019-10-12,Fitzpatrick-Robinson,Cigna,Paracetamol
+47665,168.86469004460878,WilLiAM BarRetT,Hypertension,2021-02-12,LLC Mendez,UnitedHealthcare,Penicillin
+48000,-164.29738731308544,HOLLY RoDrIguEz,Obesity,2020-05-11,Morales-Pacheco,Medicare,Penicillin
+48044,-820.1633512597364,wAnDa CHaSE,Hypertension,2021-03-26,"Jimenez and Ross Mason,",Medicare,Lipitor
+48053,50430.243510394524,lARrY bRoWN,Asthma,2021-04-07,Olson-Aguilar,Aetna,Lipitor
+48063,-289.8016205506276,KristA conLEY,Diabetes,2021-01-03,Ltd Mcneil,Aetna,Lipitor
+48127,50653.67094498859,ALExIs garCIa,Arthritis,2019-07-18,"and Hicks, Walker Jordan",Cigna,Penicillin
+48249,50549.33310708915,mAtthew HiLL,Cancer,2021-07-12,Burke-Ford,Blue Cross,Aspirin
+48488,334.39902514649964,keITH sALINAS,Asthma,2022-04-01,Nguyen-Park,Cigna,Lipitor
+48659,-1660.0093727229796,EMMA savAGE,Hypertension,2021-09-05,Armstrong LLC,Blue Cross,Penicillin
+48683,50374.333019718586,tErri joHnS dVm,Obesity,2022-01-08,Ortiz-Bright,UnitedHealthcare,Paracetamol
+48964,-378.7468149956592,HeaTheR rIOS,Asthma,2021-08-19,"Jones, Edwards Jacobs and",Blue Cross,Lipitor
+48994,-378.6964107778904,AaRON FLOWErS,Asthma,2020-06-03,"Brown, Santos and Howard",Medicare,Paracetamol
+49257,50869.02182173656,KEnnEtH KELLEY,Cancer,2020-03-21,"Torres, Rodriguez Terrell and",UnitedHealthcare,Ibuprofen
+49488,-444.0393670462154,BraNDOn DaVIS,Obesity,2022-03-26,LLC Williams,Medicare,Penicillin
+49524,50837.3368169007,juStIN GuZMaN,Arthritis,2021-10-04,Ltd Butler,Aetna,Paracetamol
+49540,50485.61091060854,mAdISOn sCoTT,Arthritis,2023-10-01,Hensley Ltd,Medicare,Aspirin
+49548,50330.5230146282,SHELBY sANTIAGo,Hypertension,2024-02-16,Inc Carson,UnitedHealthcare,Aspirin
+49714,-824.2258772924683,CHarLes phiLLIpS,Asthma,2021-02-14,"Brady Ward, Wallace and",Medicare,Lipitor
+49829,51069.77245159896,KriSToPHeR saNdeRS,Obesity,2022-08-05,Jones-Jackson,Medicare,Aspirin
+49832,50430.43090923884,diaNA SMith,Diabetes,2023-12-16,Inc Williamson,Blue Cross,Penicillin
+50082,51017.32523739917,luKE THoMAS,Cancer,2022-03-12,and Sons Reid,Aetna,Lipitor
+50099,-1316.6185812949816,tErRy WILSOn,Diabetes,2024-02-19,"Medina and Elliott Stewart,",Aetna,Paracetamol
+50185,50430.43090923884,diaNA SMith,Diabetes,2023-12-16,Inc Williamson,Blue Cross,Penicillin
+50369,-26.112523116277544,LiSA rOBInSoN,Arthritis,2022-12-29,Chandler PLC,Cigna,Penicillin
+50426,50653.67094498859,ALExIs garCIa,Arthritis,2019-07-18,"and Hicks, Walker Jordan",Cigna,Penicillin
+50467,50404.28210395663,tAyLor JOnES,Arthritis,2021-12-12,Medina-Palmer,Cigna,Aspirin
+50499,68.90974653982539,JONaTHan KellEy,Hypertension,2023-08-26,Wilson-Castro,Blue Cross,Aspirin
+50694,-228.5468538037403,tHoMas PrAtt,Obesity,2021-03-27,"and Wade, Huffman Arnold",Medicare,Paracetamol
+50698,50929.60080544264,jeNNA SULLIvaN,Asthma,2023-01-31,Sons and Owens,Medicare,Ibuprofen
+50890,-887.0242189947885,elIzABETH thOMPson,Cancer,2023-12-11,"Fitzpatrick, Nielsen and Mcdonald",Aetna,Ibuprofen
+51061,50340.32307514678,juaN bUSH,Asthma,2023-04-02,Meyer Ltd,UnitedHealthcare,Lipitor
+51116,50937.25033273697,JONAthaN sANDeRs,Diabetes,2021-03-12,Graves and Sons,UnitedHealthcare,Penicillin
+51313,52373.03237424183,kARen klInE,Cancer,2021-06-19,Hernandez-Morton,UnitedHealthcare,Penicillin
+51315,50593.68890978984,davId ADams,Asthma,2020-03-27,Inc Perez,UnitedHealthcare,Aspirin
+51369,51086.65873826023,KimBeRLy huGHEs,Cancer,2023-10-06,Bell-Zimmerman,Medicare,Paracetamol
+51548,51200.16032086256,SaMUEl LEwIs,Cancer,2022-12-05,"Douglas Evans, and Simpson",UnitedHealthcare,Lipitor
+51815,50762.5283422442,MaTthew TyleR,Asthma,2019-11-24,Lopez Group,Cigna,Ibuprofen
+51906,494.9389252906244,BRiTtNey MErCaDo,Hypertension,2022-05-31,Stanley-Johnson,UnitedHealthcare,Paracetamol
+51946,50802.08931801587,kaTIE mIlleR,Obesity,2021-03-06,Edwards-Hendrix,Medicare,Paracetamol
+52048,51280.99294571046,GaBRIel hARris,Asthma,2022-05-07,Vincent-Hernandez,UnitedHealthcare,Aspirin
+52095,-68.31962076111336,MAtThew siMMons,Cancer,2023-06-03,Smith Group,Aetna,Ibuprofen
+52162,50723.7701818125,MIcHael STuaRt,Hypertension,2020-05-11,Mcbride-Mccullough,Medicare,Ibuprofen
+52213,-1310.2728947084124,mr. ChRIStOPhER aLvARaDO,Obesity,2022-06-03,Johnson Inc,Blue Cross,Paracetamol
+52253,50441.62869710699,TAMmY RUssELl,Hypertension,2024-03-09,Davis-Bates,Aetna,Penicillin
+52488,369.8629914841339,jOrDaN paUl,Asthma,2023-06-20,Walker-Nichols,Blue Cross,Lipitor
+52629,-676.8525016635979,gABrieLlE deCkER,Arthritis,2022-11-07,Diaz-Bishop,Cigna,Penicillin
+52749,539.5149984752076,AndreA MeyEr,Diabetes,2020-11-03,Sons and Marshall,UnitedHealthcare,Aspirin
+52826,52170.03685355641,LAuRie hOod,Arthritis,2021-06-27,Walker-Garcia,Cigna,Penicillin
+52894,-353.86518565064034,JosEPh cOx,Diabetes,2019-10-13,Inc Ward,Blue Cross,Lipitor
+52940,560.3805499061419,saMantha PatTeRsOn,Cancer,2022-09-11,Roberts Sons and,Aetna,Aspirin
+53123,50371.84472592438,aNIta SMITh,Cancer,2020-05-26,Group Cruz,Blue Cross,Paracetamol
+53204,-306.3649251412676,AsHley WaRnER,Hypertension,2021-12-21,"and Wagner, Lee Klein",Aetna,Ibuprofen
+53232,-591.9174186712132,dAnIel dRaKe,Hypertension,2020-04-24,Carr Ltd,Aetna,Lipitor
+53315,50622.22589311412,rOgEr sWANsON,Cancer,2021-08-09,"Ramirez and Castro, Fitzpatrick",Cigna,Lipitor
+53381,51075.52098591952,BriAn weLLs,Hypertension,2024-02-07,Romero-Santos,Aetna,Ibuprofen
+53465,50378.30056216691,JaSon sMitH,Arthritis,2021-12-05,Conley-Wood,UnitedHealthcare,Ibuprofen
+53873,50666.40305579703,EmiLY CALlahAN,Obesity,2020-12-08,LLC Cruz,Aetna,Aspirin
+54039,50388.510514400674,LiSA AndeRsoN,Asthma,2022-08-18,Lopez-Kim,Cigna,Lipitor
+54066,51431.97717903087,Erin HaNSen,Asthma,2021-10-25,Inc Torres,Medicare,Ibuprofen
+54103,50405.040651952746,JaMES TOrREs,Arthritis,2020-12-14,"Stone, Ingram and Deleon",UnitedHealthcare,Penicillin
+54136,-199.66379451099877,DR. micHaEl MckAy,Cancer,2019-05-31,"Mcconnell and Rios, Clark",UnitedHealthcare,Ibuprofen
+54264,399.6015121775447,daViD Banks,Asthma,2021-01-04,Hood Ltd,Aetna,Penicillin
+54478,50505.81297177773,aDaM wATkins,Hypertension,2020-08-05,Hernandez-Rhodes,Medicare,Paracetamol
+54819,50613.34460981735,stePhaNie smith,Obesity,2020-02-24,Phillips-Reed,Blue Cross,Paracetamol
+54837,50633.07322906576,tom SmITH,Diabetes,2021-01-05,PLC Brown,Aetna,Paracetamol
+55276,-308.584268826939,JOhN fERRELl,Hypertension,2019-05-20,Inc Spencer,Medicare,Paracetamol
+55346,51975.96813526631,pAmElA NoRmAn,Arthritis,2023-04-22,"and Small Stephens Harrington,",Blue Cross,Aspirin
+55382,50526.712854624784,kRiStiN orTIZ,Asthma,2020-04-01,"Yu and Mckenzie Lucas,",UnitedHealthcare,Paracetamol

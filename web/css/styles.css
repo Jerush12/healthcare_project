@@ -1,0 +1,67 @@
+/* web/css/styles.css */
+
+/* Basic reset */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue"; }
+
+body {
+  background: linear-gradient(135deg, #0f172a 0%, #071129 50%, #08121a 100%);
+  color: #e6eef8;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+/* Header */
+.site-header {
+  background: linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 20px rgba(3,7,18,0.7);
+}
+.site-header h1 { font-size: 28px; letter-spacing: 0.4px; }
+.subtitle { color: #9fb0d6; margin-top: 6px; }
+
+/* Content layout */
+.content { display: grid; gap: 18px; grid-template-columns: 1fr; }
+
+/* Card style */
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 8px 30px rgba(2,6,20,0.6);
+  transition: transform 220ms cubic-bezier(.2,.9,.2,1), box-shadow 220ms;
+}
+.card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 16px 40px rgba(6,12,35,0.75);
+}
+
+/* Images */
+.visual { width: 100%; border-radius: 8px; margin-top: 10px; border: 1px solid rgba(255,255,255,0.04); }
+.visual.small { width: 48%; display: inline-block; vertical-align: top; }
+
+/* Special grid for side-by-side */
+.two-grid { display:flex; gap: 12px; align-items: stretch; }
+
+/* Recommendation styling */
+.recommendation {
+  background: linear-gradient(90deg, rgba(255,255,255,0.012), rgba(255,255,255,0.02));
+  border-left: 4px solid #4fd1c5;
+  padding: 14px;
+  border-radius: 8px;
+  color: #dff6f3;
+}
+
+/* Footer */
+.site-footer {
+  margin-top: 20px;
+  text-align: center;
+  color: #7f9ab6;
+}
+
+/* Responsive */
+@media (min-width: 900px) {
+  .content { grid-template-columns: 1fr 1fr; }
+  .card { min-height: 120px; }
+}
